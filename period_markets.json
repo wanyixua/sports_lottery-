@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "capturedAt": "2026-11-29T15:29:18+00:00",
+  "capturedAt": "2026-11-29T17:52:31+00:00",
   "source": "RH public event pages; displayPrice is INDICATIVE, yesAsk/noAsk only when verified",
   "games": [
     {
@@ -15,8 +15,8 @@
                 "owner": "CLE",
                 "label": "Cleveland",
                 "displayPrice": 48.0,
-                "yesAsk": 49.0,
-                "noAsk": 54.0,
+                "yesAsk": 48.0,
+                "noAsk": 53.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -24,8 +24,8 @@
                 "owner": "MIA",
                 "label": "Miami",
                 "displayPrice": 48.0,
-                "yesAsk": 47.0,
-                "noAsk": 55.0,
+                "yesAsk": 48.0,
+                "noAsk": 53.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -50,7 +50,7 @@
                 "id": "display-spread-CLE-1p5",
                 "owner": "CLE",
                 "label": "Cleveland wins by over 1.5 points",
-                "displayPrice": 47.0,
+                "displayPrice": 45.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -63,11 +63,20 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-CLE-15p5",
+                "owner": "CLE",
+                "label": "Cleveland wins by over 15.5 points",
+                "displayPrice": 8.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 16,
+            "expectedMinChoices": 17,
             "completeness": "partial"
           },
           "total": {
@@ -83,19 +92,19 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "display-total-over-123p5",
+                "id": "display-total-over-121p5",
                 "owner": "over",
-                "label": "Over 123.5 points",
-                "displayPrice": 45.0,
+                "label": "Over 121.5 points",
+                "displayPrice": 56.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "display-total-over-121p5",
+                "id": "display-total-over-123p5",
                 "owner": "over",
-                "label": "Over 121.5 points",
-                "displayPrice": 44.0,
+                "label": "Over 123.5 points",
+                "displayPrice": 50.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -122,16 +131,16 @@
               {
                 "id": "c3d467cb-23c9-49df-8683-018b7cd9fad1",
                 "label": "Cleveland",
-                "yesAsk": 49.0,
-                "noAsk": 56.0,
+                "yesAsk": 51.0,
+                "noAsk": 55.0,
                 "owner": "CLE",
                 "displayPrice": null
               },
               {
                 "id": "6ee849e0-ab50-4059-8c7e-ed8f8176cf92",
                 "label": "Miami",
-                "yesAsk": 60.0,
-                "noAsk": 54.0,
+                "yesAsk": 55.0,
+                "noAsk": 59.0,
                 "owner": "MIA",
                 "displayPrice": null
               }
@@ -194,9 +203,9 @@
                 "id": "display-MIA",
                 "owner": "MIA",
                 "label": "Miami",
-                "displayPrice": 52.0,
-                "yesAsk": 52.0,
-                "noAsk": 49.0,
+                "displayPrice": 51.0,
+                "yesAsk": 49.0,
+                "noAsk": 53.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -204,8 +213,8 @@
                 "owner": "CLE",
                 "label": "Cleveland",
                 "displayPrice": 46.0,
-                "yesAsk": 46.0,
-                "noAsk": 56.0,
+                "yesAsk": 48.0,
+                "noAsk": 54.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -230,7 +239,16 @@
                 "id": "display-spread-MIA-1p5",
                 "owner": "MIA",
                 "label": "Miami wins by over 1.5 points",
-                "displayPrice": 45.0,
+                "displayPrice": 43.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-MIA-2p5",
+                "owner": "MIA",
+                "label": "Miami wins by over 2.5 points",
+                "displayPrice": 40.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -238,17 +256,26 @@
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 9,
+            "expectedMinChoices": 10,
             "completeness": "partial"
           },
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/miami-vs-cleveland-1st-quarter-total-nov-29-2026/",
             "choices": [
               {
-                "id": "display-total-over-50p5",
+                "id": "display-total-over-54p5",
                 "owner": "over",
-                "label": "Over 50.5 points",
-                "displayPrice": 94.0,
+                "label": "Over 54.5 points",
+                "displayPrice": 82.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-58p5",
+                "owner": "over",
+                "label": "Over 58.5 points",
+                "displayPrice": 66.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -257,7 +284,7 @@
                 "id": "display-total-over-62p5",
                 "owner": "over",
                 "label": "Over 62.5 points",
-                "displayPrice": 47.0,
+                "displayPrice": 49.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -266,7 +293,7 @@
                 "id": "display-total-over-64p5",
                 "owner": "over",
                 "label": "Over 64.5 points",
-                "displayPrice": 38.0,
+                "displayPrice": 36.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -276,15 +303,6 @@
                 "owner": "over",
                 "label": "Over 66.5 points",
                 "displayPrice": 29.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-total-over-74p5",
-                "owner": "over",
-                "label": "Over 74.5 points",
-                "displayPrice": 6.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -305,8 +323,8 @@
                 "owner": "MIA",
                 "label": "Miami",
                 "displayPrice": 51.0,
-                "yesAsk": 48.0,
-                "noAsk": 56.0,
+                "yesAsk": 47.0,
+                "noAsk": 55.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -323,7 +341,7 @@
                 "owner": "tie",
                 "label": "Tie",
                 "displayPrice": 7.0,
-                "yesAsk": 6.0,
+                "yesAsk": 7.0,
                 "noAsk": 96.0,
                 "priceSource": "RH public event selection (indicative)"
               }
@@ -345,10 +363,37 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/miami-vs-cleveland-2nd-quarter-total-nov-29-2026/",
             "choices": [
               {
+                "id": "display-total-over-52p5",
+                "owner": "over",
+                "label": "Over 52.5 points",
+                "displayPrice": 82.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-total-over-58p5",
                 "owner": "over",
                 "label": "Over 58.5 points",
-                "displayPrice": 56.0,
+                "displayPrice": 61.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-66p5",
+                "owner": "over",
+                "label": "Over 66.5 points",
+                "displayPrice": 23.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-68p5",
+                "owner": "over",
+                "label": "Over 68.5 points",
+                "displayPrice": 16.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -365,7 +410,7 @@
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 10,
+            "expectedMinChoices": 13,
             "completeness": "partial"
           }
         },
@@ -379,7 +424,7 @@
                 "label": "Miami",
                 "displayPrice": 53.0,
                 "yesAsk": 51.0,
-                "noAsk": 58.0,
+                "noAsk": 55.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -387,15 +432,15 @@
                 "owner": "CLE",
                 "label": "Cleveland",
                 "displayPrice": 50.0,
-                "yesAsk": 49.0,
-                "noAsk": 60.0,
+                "yesAsk": 50.0,
+                "noAsk": 59.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "8a192c41-d4ae-46b5-a6fc-801d483ffd77",
                 "label": "Tie",
                 "yesAsk": 7.0,
-                "noAsk": 98.0,
+                "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
               }
@@ -415,10 +460,20 @@
           },
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/miami-vs-cleveland-3rd-quarter-total-nov-29-2026/",
-            "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "choices": [
+              {
+                "id": "display-total-over-62p5",
+                "owner": "over",
+                "label": "Over 62.5 points",
+                "displayPrice": 33.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 8,
+            "expectedMinChoices": 9,
             "completeness": "partial"
           }
         },
@@ -430,25 +485,26 @@
                 "id": "display-CLE",
                 "owner": "CLE",
                 "label": "Cleveland",
-                "displayPrice": 60.0,
-                "yesAsk": 49.0,
+                "displayPrice": 48.0,
+                "yesAsk": 48.0,
                 "noAsk": 58.0,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 8.0,
+                "yesAsk": 7.0,
+                "noAsk": 97.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "2a32d274-b147-4223-a3d3-28efd2fb35d1",
                 "label": "Miami",
                 "yesAsk": 51.0,
-                "noAsk": 59.0,
+                "noAsk": 56.0,
                 "owner": "MIA",
-                "displayPrice": null
-              },
-              {
-                "id": "007d8487-acc3-447c-84b0-7d7338e4f542",
-                "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": 98.0,
-                "owner": "tie",
                 "displayPrice": null
               }
             ],
@@ -472,7 +528,34 @@
                 "id": "display-total-over-56p5",
                 "owner": "over",
                 "label": "Over 56.5 points",
-                "displayPrice": 46.0,
+                "displayPrice": 48.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-60p5",
+                "owner": "over",
+                "label": "Over 60.5 points",
+                "displayPrice": 31.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-66p5",
+                "owner": "over",
+                "label": "Over 66.5 points",
+                "displayPrice": 12.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-68p5",
+                "owner": "over",
+                "label": "Over 68.5 points",
+                "displayPrice": 7.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -480,7 +563,7 @@
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 9,
+            "expectedMinChoices": 12,
             "completeness": "partial"
           }
         }
@@ -498,7 +581,7 @@
                 "owner": "SAS",
                 "label": "San Antonio",
                 "displayPrice": 58.0,
-                "yesAsk": 57.0,
+                "yesAsk": 58.0,
                 "noAsk": 45.0,
                 "priceSource": "RH public event selection (indicative)"
               },
@@ -508,7 +591,7 @@
                 "label": "Boston",
                 "displayPrice": 40.0,
                 "yesAsk": 39.0,
-                "noAsk": 63.0,
+                "noAsk": 62.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -539,6 +622,15 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
+                "id": "display-spread-SAS-4p5",
+                "owner": "SAS",
+                "label": "San Antonio wins by over 4.5 points",
+                "displayPrice": 44.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-spread-SAS-8p5",
                 "owner": "SAS",
                 "label": "San Antonio wins by over 8.5 points",
@@ -564,15 +656,6 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-spread-BOS-13p5",
-                "owner": "BOS",
-                "label": "Boston wins by over 13.5 points",
-                "displayPrice": 5.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
@@ -584,10 +667,46 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/boston-vs-san-antonio-1st-half-total-nov-29-2026/",
             "choices": [
               {
+                "id": "display-total-over-101p5",
+                "owner": "over",
+                "label": "Over 101.5 points",
+                "displayPrice": 75.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-103p5",
+                "owner": "over",
+                "label": "Over 103.5 points",
+                "displayPrice": 68.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-total-over-109p5",
                 "owner": "over",
                 "label": "Over 109.5 points",
-                "displayPrice": 53.0,
+                "displayPrice": 51.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-113p5",
+                "owner": "over",
+                "label": "Over 113.5 points",
+                "displayPrice": 42.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-115p5",
+                "owner": "over",
+                "label": "Over 115.5 points",
+                "displayPrice": 33.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -595,7 +714,7 @@
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 15,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           }
         },
@@ -607,14 +726,14 @@
                 "id": "af13818a-d6f3-4927-83bc-44dcdad42a36",
                 "label": "Boston",
                 "yesAsk": 46.0,
-                "noAsk": 70.0,
+                "noAsk": 65.0,
                 "owner": "BOS",
                 "displayPrice": null
               },
               {
                 "id": "6c9ebce7-5a17-4f99-8465-4694db880b72",
                 "label": "San Antonio",
-                "yesAsk": 64.0,
+                "yesAsk": 62.0,
                 "noAsk": 45.0,
                 "owner": "SAS",
                 "displayPrice": null
@@ -635,10 +754,29 @@
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/boston-vs-san-antonio-2nd-half-spread-nov-29-2026/",
-            "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "choices": [
+              {
+                "id": "display-spread-BOS-10p5",
+                "owner": "BOS",
+                "label": "Boston wins by over 10.5 points",
+                "displayPrice": 9.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-BOS-12p5",
+                "owner": "BOS",
+                "label": "Boston wins by over 12.5 points",
+                "displayPrice": 6.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 14,
+            "expectedMinChoices": 16,
             "completeness": "partial"
           },
           "total": {
@@ -667,9 +805,9 @@
                 "id": "display-BOS",
                 "owner": "BOS",
                 "label": "Boston",
-                "displayPrice": 42.0,
+                "displayPrice": 40.0,
                 "yesAsk": 40.0,
-                "noAsk": 62.0,
+                "noAsk": 61.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -678,7 +816,7 @@
                 "label": "Tie",
                 "displayPrice": 6.0,
                 "yesAsk": 5.0,
-                "noAsk": 97.0,
+                "noAsk": 96.0,
                 "priceSource": "RH public event selection (indicative)"
               }
             ],
@@ -691,6 +829,24 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/boston-vs-san-antonio-1st-quarter-spread-nov-29-2026/",
             "choices": [
               {
+                "id": "display-spread-SAS-1p5",
+                "owner": "SAS",
+                "label": "San Antonio wins by over 1.5 points",
+                "displayPrice": 48.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-SAS-3p5",
+                "owner": "SAS",
+                "label": "San Antonio wins by over 3.5 points",
+                "displayPrice": 38.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-spread-BOS-1p5",
                 "owner": "BOS",
                 "label": "Boston wins by over 1.5 points",
@@ -698,11 +854,29 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-BOS-2p5",
+                "owner": "BOS",
+                "label": "Boston wins by over 2.5 points",
+                "displayPrice": 33.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-BOS-6p5",
+                "owner": "BOS",
+                "label": "Boston wins by over 6.5 points",
+                "displayPrice": 16.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 9,
+            "expectedMinChoices": 13,
             "completeness": "partial"
           },
           "total": {
@@ -734,11 +908,29 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-59p5",
+                "owner": "over",
+                "label": "Over 59.5 points",
+                "displayPrice": 33.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-65p5",
+                "owner": "over",
+                "label": "Over 65.5 points",
+                "displayPrice": 10.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 11,
+            "expectedMinChoices": 13,
             "completeness": "partial"
           }
         },
@@ -752,14 +944,14 @@
                 "label": "San Antonio",
                 "displayPrice": 56.0,
                 "yesAsk": 53.0,
-                "noAsk": 55.0,
+                "noAsk": 56.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "af7777e1-81d3-4039-8b94-92408ce427c2",
                 "label": "Boston",
-                "yesAsk": 46.0,
-                "noAsk": 61.0,
+                "yesAsk": 44.0,
+                "noAsk": 60.0,
                 "owner": "BOS",
                 "displayPrice": null
               },
@@ -767,7 +959,7 @@
                 "id": "3279ee5c-b2fc-4ebb-94c8-e9c084015c3b",
                 "label": "Tie",
                 "yesAsk": 8.0,
-                "noAsk": 98.0,
+                "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
               }
@@ -823,15 +1015,15 @@
                 "owner": "BOS",
                 "label": "Boston",
                 "displayPrice": 44.0,
-                "yesAsk": 44.0,
-                "noAsk": 62.0,
+                "yesAsk": 45.0,
+                "noAsk": 60.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "6a8bfc7a-b627-47a3-8dbb-ae65b056c408",
                 "label": "San Antonio",
-                "yesAsk": 55.0,
-                "noAsk": 52.0,
+                "yesAsk": 54.0,
+                "noAsk": 53.0,
                 "owner": "SAS",
                 "displayPrice": null
               },
@@ -839,7 +1031,7 @@
                 "id": "05cb7b3b-3320-462f-bc54-068b0300387a",
                 "label": "Tie",
                 "yesAsk": 8.0,
-                "noAsk": 98.0,
+                "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
               }
@@ -904,7 +1096,7 @@
                 "owner": "SAS",
                 "label": "San Antonio",
                 "displayPrice": 57.0,
-                "yesAsk": 54.0,
+                "yesAsk": 53.0,
                 "noAsk": 51.0,
                 "priceSource": "RH public event selection (indicative)"
               },
@@ -933,10 +1125,20 @@
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/boston-vs-san-antonio-4th-quarter-spread-nov-29-2026/",
-            "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "choices": [
+              {
+                "id": "display-spread-BOS-8p5",
+                "owner": "BOS",
+                "label": "Boston wins by over 8.5 points",
+                "displayPrice": 9.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 8,
+            "expectedMinChoices": 9,
             "completeness": "partial"
           },
           "total": {
@@ -1086,7 +1288,7 @@
               {
                 "id": "e7b7c470-b455-47c7-b645-1f883a74f4cf",
                 "label": "Utah",
-                "yesAsk": 40.0,
+                "yesAsk": 39.0,
                 "noAsk": 63.0,
                 "owner": "UTA",
                 "displayPrice": null
@@ -1112,7 +1314,7 @@
                 "id": "display-spread-PHX-1p5",
                 "owner": "PHX",
                 "label": "Phoenix wins by over 1.5 points",
-                "displayPrice": 57.0,
+                "displayPrice": 54.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1121,7 +1323,7 @@
                 "id": "display-spread-PHX-2p5",
                 "owner": "PHX",
                 "label": "Phoenix wins by over 2.5 points",
-                "displayPrice": 52.0,
+                "displayPrice": 48.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1134,16 +1336,43 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-PHX-18p5",
+                "owner": "PHX",
+                "label": "Phoenix wins by over 18.5 points",
+                "displayPrice": 6.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-PHX-20p5",
+                "owner": "PHX",
+                "label": "Phoenix wins by over 20.5 points",
+                "displayPrice": 4.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 17,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           },
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/phoenix-vs-utah-1st-half-total-nov-29-2026/",
             "choices": [
+              {
+                "id": "display-total-over-107p5",
+                "owner": "over",
+                "label": "Over 107.5 points",
+                "displayPrice": 72.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
               {
                 "id": "display-total-over-109p5",
                 "owner": "over",
@@ -1157,7 +1386,25 @@
                 "id": "display-total-over-113p5",
                 "owner": "over",
                 "label": "Over 113.5 points",
-                "displayPrice": 58.0,
+                "displayPrice": 51.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-121p5",
+                "owner": "over",
+                "label": "Over 121.5 points",
+                "displayPrice": 29.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-123p5",
+                "owner": "over",
+                "label": "Over 123.5 points",
+                "displayPrice": 24.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1165,7 +1412,7 @@
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 16,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           }
         },
@@ -1177,15 +1424,15 @@
                 "id": "4768026b-53e4-4144-a5c7-4645a84d408a",
                 "label": "Phoenix",
                 "yesAsk": 63.0,
-                "noAsk": 64.0,
+                "noAsk": 56.0,
                 "owner": "PHX",
                 "displayPrice": null
               },
               {
                 "id": "0e6183ad-7329-4617-8899-dc974f7c3853",
                 "label": "Utah",
-                "yesAsk": 50.0,
-                "noAsk": 74.0,
+                "yesAsk": 44.0,
+                "noAsk": 72.0,
                 "owner": "UTA",
                 "displayPrice": null
               },
@@ -1216,6 +1463,24 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
+                "id": "display-spread-UTA-5p5",
+                "owner": "UTA",
+                "label": "Utah wins by over 5.5 points",
+                "displayPrice": 19.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-PHX-14p5",
+                "owner": "PHX",
+                "label": "Phoenix wins by over 14.5 points",
+                "displayPrice": 7.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-spread-PHX-6p5",
                 "owner": "PHX",
                 "label": "Phoenix wins by over 6.5 points",
@@ -1236,7 +1501,7 @@
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 17,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           },
           "total": {
@@ -1273,8 +1538,8 @@
               {
                 "id": "9db09f73-6a5d-43ce-915b-5e8cb860e578",
                 "label": "Phoenix",
-                "yesAsk": 54.0,
-                "noAsk": 49.0,
+                "yesAsk": 55.0,
+                "noAsk": 48.0,
                 "owner": "PHX",
                 "displayPrice": null
               }
@@ -1309,7 +1574,7 @@
                 "id": "display-total-over-54p5",
                 "owner": "over",
                 "label": "Over 54.5 points",
-                "displayPrice": 65.0,
+                "displayPrice": 67.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1336,7 +1601,7 @@
                 "id": "display-total-over-62p5",
                 "owner": "over",
                 "label": "Over 62.5 points",
-                "displayPrice": 30.0,
+                "displayPrice": 31.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1366,8 +1631,8 @@
                 "owner": "PHX",
                 "label": "Phoenix",
                 "displayPrice": 60.0,
-                "yesAsk": 59.0,
-                "noAsk": 56.0,
+                "yesAsk": 55.0,
+                "noAsk": 51.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -1375,15 +1640,15 @@
                 "owner": "UTA",
                 "label": "Utah",
                 "displayPrice": 33.0,
-                "yesAsk": 44.0,
-                "noAsk": 64.0,
+                "yesAsk": 43.0,
+                "noAsk": 61.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "d15fbd17-a914-4628-8301-1026b0019254",
                 "label": "Tie",
                 "yesAsk": 8.0,
-                "noAsk": 98.0,
+                "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
               }
@@ -1415,10 +1680,28 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/phoenix-vs-utah-2nd-quarter-total-nov-29-2026/",
             "choices": [
               {
+                "id": "display-total-over-48p5",
+                "owner": "over",
+                "label": "Over 48.5 points",
+                "displayPrice": 86.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-54p5",
+                "owner": "over",
+                "label": "Over 54.5 points",
+                "displayPrice": 61.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-total-over-56p5",
                 "owner": "over",
                 "label": "Over 56.5 points",
-                "displayPrice": 49.0,
+                "displayPrice": 51.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1426,7 +1709,7 @@
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 9,
+            "expectedMinChoices": 11,
             "completeness": "partial"
           }
         },
@@ -1439,8 +1722,8 @@
                 "owner": "PHX",
                 "label": "Phoenix",
                 "displayPrice": 56.0,
-                "yesAsk": 57.0,
-                "noAsk": 52.0,
+                "yesAsk": 56.0,
+                "noAsk": 55.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -1448,15 +1731,15 @@
                 "owner": "UTA",
                 "label": "Utah",
                 "displayPrice": 12.0,
-                "yesAsk": 44.0,
-                "noAsk": 65.0,
+                "yesAsk": 43.0,
+                "noAsk": 61.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "b34f77aa-3aa7-48ab-8e61-eabe173d2d35",
                 "label": "Tie",
                 "yesAsk": 8.0,
-                "noAsk": 98.0,
+                "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
               }
@@ -1502,15 +1785,15 @@
                 "owner": "UTA",
                 "label": "Utah",
                 "displayPrice": 45.0,
-                "yesAsk": 48.0,
-                "noAsk": 60.0,
+                "yesAsk": 47.0,
+                "noAsk": 65.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "fa111822-f2c8-42e8-b017-98f91979f113",
                 "label": "Phoenix",
                 "yesAsk": 55.0,
-                "noAsk": 58.0,
+                "noAsk": 57.0,
                 "owner": "PHX",
                 "displayPrice": null
               },
@@ -1576,8 +1859,8 @@
               {
                 "id": "c73cda8d-642a-435f-a19a-78df4d2dccee",
                 "label": "New York",
-                "yesAsk": 60.0,
-                "noAsk": 43.0,
+                "yesAsk": 59.0,
+                "noAsk": 42.0,
                 "owner": "NYK",
                 "displayPrice": null
               },
@@ -1585,7 +1868,7 @@
                 "id": "5c03efd3-667e-4c12-beb4-194a0b781776",
                 "label": "Atlanta",
                 "yesAsk": 38.0,
-                "noAsk": 65.0,
+                "noAsk": 64.0,
                 "owner": "ATL",
                 "displayPrice": null
               }
@@ -1602,7 +1885,7 @@
                 "id": "display-spread-NYK-3p5",
                 "owner": "NYK",
                 "label": "New York wins by over 3.5 points",
-                "displayPrice": 50.0,
+                "displayPrice": 45.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1662,10 +1945,28 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
+                "id": "display-total-over-113p5",
+                "owner": "over",
+                "label": "Over 113.5 points",
+                "displayPrice": 41.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-total-over-121p5",
                 "owner": "over",
                 "label": "Over 121.5 points",
                 "displayPrice": 12.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-127p5",
+                "owner": "over",
+                "label": "Over 127.5 points",
+                "displayPrice": 9.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1682,7 +1983,7 @@
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 17,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           }
         },
@@ -1693,7 +1994,7 @@
               {
                 "id": "3d3cb172-fc35-4633-8772-58744102b367",
                 "label": "Atlanta",
-                "yesAsk": 48.0,
+                "yesAsk": 43.0,
                 "noAsk": 74.0,
                 "owner": "ATL",
                 "displayPrice": null
@@ -1709,8 +2010,8 @@
               {
                 "id": "ed86ec07-e925-45d3-ad00-a2c6381804d3",
                 "label": "New York",
-                "yesAsk": 67.0,
-                "noAsk": 46.0,
+                "yesAsk": 65.0,
+                "noAsk": 45.0,
                 "owner": "NYK",
                 "displayPrice": null
               }
@@ -1731,19 +2032,83 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-NYK-4p5",
+                "owner": "NYK",
+                "label": "New York wins by over 4.5 points",
+                "displayPrice": 45.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-NYK-8p5",
+                "owner": "NYK",
+                "label": "New York wins by over 8.5 points",
+                "displayPrice": 31.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-ATL-9p5",
+                "owner": "ATL",
+                "label": "Atlanta wins by over 9.5 points",
+                "displayPrice": 10.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-ATL-13p5",
+                "owner": "ATL",
+                "label": "Atlanta wins by over 13.5 points",
+                "displayPrice": 5.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 15,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           },
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/atlanta-vs-new-york-2nd-half-total-nov-29-2026/",
-            "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "choices": [
+              {
+                "id": "display-total-over-116p5",
+                "owner": "over",
+                "label": "Over 116.5 points",
+                "displayPrice": 11.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-118p5",
+                "owner": "over",
+                "label": "Over 118.5 points",
+                "displayPrice": 10.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-122p5",
+                "owner": "over",
+                "label": "Over 122.5 points",
+                "displayPrice": 5.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 14,
+            "expectedMinChoices": 17,
             "completeness": "partial"
           }
         },
@@ -1752,6 +2117,15 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/atlanta-vs-new-york-1st-quarter-winner-nov-29-2026/",
             "choices": [
               {
+                "id": "display-ATL",
+                "owner": "ATL",
+                "label": "Atlanta",
+                "displayPrice": 39.0,
+                "yesAsk": 39.0,
+                "noAsk": 62.0,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-tie",
                 "owner": "tie",
                 "label": "Tie",
@@ -1759,14 +2133,6 @@
                 "yesAsk": 5.0,
                 "noAsk": 97.0,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "6437bc72-5bc8-4a83-9a89-112fa4e72275",
-                "label": "Atlanta",
-                "yesAsk": 39.0,
-                "noAsk": 62.0,
-                "owner": "ATL",
-                "displayPrice": null
               },
               {
                 "id": "cd26fbf3-efbf-4f0e-b8ce-b7e1d5c1372d",
@@ -1789,7 +2155,16 @@
                 "id": "display-spread-NYK-1p5",
                 "owner": "NYK",
                 "label": "New York wins by over 1.5 points",
-                "displayPrice": 52.0,
+                "displayPrice": 49.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-NYK-3p5",
+                "owner": "NYK",
+                "label": "New York wins by over 3.5 points",
+                "displayPrice": 39.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1798,7 +2173,16 @@
                 "id": "display-spread-ATL-1p5",
                 "owner": "ATL",
                 "label": "Atlanta wins by over 1.5 points",
-                "displayPrice": 33.0,
+                "displayPrice": 38.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-ATL-2p5",
+                "owner": "ATL",
+                "label": "Atlanta wins by over 2.5 points",
+                "displayPrice": 34.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1807,16 +2191,7 @@
                 "id": "display-spread-ATL-6p5",
                 "owner": "ATL",
                 "label": "Atlanta wins by over 6.5 points",
-                "displayPrice": 13.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-spread-ATL-8p5",
-                "owner": "ATL",
-                "label": "Atlanta wins by over 8.5 points",
-                "displayPrice": 7.0,
+                "displayPrice": 17.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1824,17 +2199,53 @@
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 12,
+            "expectedMinChoices": 13,
             "completeness": "partial"
           },
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/atlanta-vs-new-york-1st-quarter-total-nov-29-2026/",
             "choices": [
               {
+                "id": "display-total-over-44p5",
+                "owner": "over",
+                "label": "Over 44.5 points",
+                "displayPrice": 94.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-46p5",
+                "owner": "over",
+                "label": "Over 46.5 points",
+                "displayPrice": 90.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-total-over-48p5",
                 "owner": "over",
                 "label": "Over 48.5 points",
-                "displayPrice": 88.0,
+                "displayPrice": 84.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-66p5",
+                "owner": "over",
+                "label": "Over 66.5 points",
+                "displayPrice": 8.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-68p5",
+                "owner": "over",
+                "label": "Over 68.5 points",
+                "displayPrice": 5.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1842,7 +2253,7 @@
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 9,
+            "expectedMinChoices": 13,
             "completeness": "partial"
           }
         },
@@ -1855,15 +2266,15 @@
                 "owner": "ATL",
                 "label": "Atlanta",
                 "displayPrice": 31.0,
-                "yesAsk": 43.0,
-                "noAsk": 68.0,
+                "yesAsk": 42.0,
+                "noAsk": 65.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "ae571e8d-779c-4fd7-b89f-909e0ccc4238",
                 "label": "New York",
-                "yesAsk": 58.0,
-                "noAsk": 49.0,
+                "yesAsk": 57.0,
+                "noAsk": 52.0,
                 "owner": "NYK",
                 "displayPrice": null
               },
@@ -1871,7 +2282,7 @@
                 "id": "b7cce1fd-c9ce-4442-9d79-53bf718f1b1e",
                 "label": "Tie",
                 "yesAsk": 8.0,
-                "noAsk": 98.0,
+                "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
               }
@@ -1964,7 +2375,7 @@
                 "label": "New York",
                 "displayPrice": 42.0,
                 "yesAsk": 55.0,
-                "noAsk": 54.0,
+                "noAsk": 53.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -1979,7 +2390,7 @@
                 "id": "e986c89d-779b-49a7-9f58-0da357a892cb",
                 "label": "Tie",
                 "yesAsk": 8.0,
-                "noAsk": 98.0,
+                "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
               }
@@ -1996,7 +2407,7 @@
                 "id": "display-spread-NYK-1p5",
                 "owner": "NYK",
                 "label": "New York wins by over 1.5 points",
-                "displayPrice": 41.0,
+                "displayPrice": 52.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -2062,14 +2473,14 @@
                 "label": "Atlanta",
                 "displayPrice": 33.0,
                 "yesAsk": 43.0,
-                "noAsk": 68.0,
+                "noAsk": 66.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "e074fb2a-a6c0-499d-94d5-43f8574387f8",
                 "label": "New York",
-                "yesAsk": 57.0,
-                "noAsk": 52.0,
+                "yesAsk": 56.0,
+                "noAsk": 53.0,
                 "owner": "NYK",
                 "displayPrice": null
               },
@@ -2089,10 +2500,20 @@
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/atlanta-vs-new-york-4th-quarter-spread-nov-29-2026/",
-            "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "choices": [
+              {
+                "id": "display-spread-NYK-1p5",
+                "owner": "NYK",
+                "label": "New York wins by over 1.5 points",
+                "displayPrice": 52.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 8,
+            "expectedMinChoices": 9,
             "completeness": "partial"
           },
           "total": {
@@ -2114,12 +2535,13 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/denver-vs-toronto-1st-half-winner-nov-29-2026/",
             "choices": [
               {
-                "id": "9633ca03-f5f3-4abb-a0e6-99a40dfd302c",
-                "label": "Denver",
-                "yesAsk": 54.0,
-                "noAsk": 48.0,
+                "id": "display-DEN",
                 "owner": "DEN",
-                "displayPrice": null
+                "label": "Denver",
+                "displayPrice": 53.0,
+                "yesAsk": 53.0,
+                "noAsk": 50.0,
+                "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "eacf4b5b-a0fe-4a3f-a174-ba76d002b81c",
@@ -2146,6 +2568,15 @@
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/denver-vs-toronto-1st-half-spread-nov-29-2026/",
             "choices": [
+              {
+                "id": "display-spread-DEN-1p5",
+                "owner": "DEN",
+                "label": "Denver wins by over 1.5 points",
+                "displayPrice": 48.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
               {
                 "id": "display-spread-DEN-7p5",
                 "owner": "DEN",
@@ -2181,15 +2612,6 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-spread-TOR-10p5",
-                "owner": "TOR",
-                "label": "Toronto wins by over 10.5 points",
-                "displayPrice": 9.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
@@ -2201,10 +2623,37 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/denver-vs-toronto-1st-half-total-nov-29-2026/",
             "choices": [
               {
+                "id": "display-total-over-99p5",
+                "owner": "over",
+                "label": "Over 99.5 points",
+                "displayPrice": 76.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-101p5",
+                "owner": "over",
+                "label": "Over 101.5 points",
+                "displayPrice": 70.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-total-over-107p5",
                 "owner": "over",
                 "label": "Over 107.5 points",
                 "displayPrice": 55.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-109p5",
+                "owner": "over",
+                "label": "Over 109.5 points",
+                "displayPrice": 43.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -2217,20 +2666,11 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-total-over-121p5",
-                "owner": "over",
-                "label": "Over 121.5 points",
-                "displayPrice": 7.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 17,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           }
         },
@@ -2250,14 +2690,14 @@
                 "id": "d0855b2a-4909-4309-a85c-bd7524689ed5",
                 "label": "Toronto",
                 "yesAsk": 57.0,
-                "noAsk": 74.0,
+                "noAsk": 72.0,
                 "owner": "TOR",
                 "displayPrice": null
               },
               {
                 "id": "fc591247-3fdd-48d0-9bc2-2c8f518bf418",
                 "label": "Denver",
-                "yesAsk": 61.0,
+                "yesAsk": 62.0,
                 "noAsk": 63.0,
                 "owner": "DEN",
                 "displayPrice": null
@@ -2270,10 +2710,47 @@
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/denver-vs-toronto-2nd-half-spread-nov-29-2026/",
-            "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "choices": [
+              {
+                "id": "display-spread-DEN-7p5",
+                "owner": "DEN",
+                "label": "Denver wins by over 7.5 points",
+                "displayPrice": 7.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-DEN-15p5",
+                "owner": "DEN",
+                "label": "Denver wins by over 15.5 points",
+                "displayPrice": 5.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-DEN-17p5",
+                "owner": "DEN",
+                "label": "Denver wins by over 17.5 points",
+                "displayPrice": 5.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-DEN-19p5",
+                "owner": "DEN",
+                "label": "Denver wins by over 19.5 points",
+                "displayPrice": 3.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 14,
+            "expectedMinChoices": 18,
             "completeness": "partial"
           },
           "total": {
@@ -2332,6 +2809,15 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/denver-vs-toronto-1st-quarter-total-nov-29-2026/",
             "choices": [
               {
+                "id": "display-total-over-44p5",
+                "owner": "over",
+                "label": "Over 44.5 points",
+                "displayPrice": 90.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-total-over-50p5",
                 "owner": "over",
                 "label": "Over 50.5 points",
@@ -2353,7 +2839,7 @@
                 "id": "display-total-over-56p5",
                 "owner": "over",
                 "label": "Over 56.5 points",
-                "displayPrice": 44.0,
+                "displayPrice": 41.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -2362,16 +2848,7 @@
                 "id": "display-total-over-58p5",
                 "owner": "over",
                 "label": "Over 58.5 points",
-                "displayPrice": 32.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-total-over-60p5",
-                "owner": "over",
-                "label": "Over 60.5 points",
-                "displayPrice": 27.0,
+                "displayPrice": 30.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -2393,7 +2870,7 @@
                 "label": "Denver",
                 "displayPrice": 39.0,
                 "yesAsk": 54.0,
-                "noAsk": 53.0,
+                "noAsk": 54.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -2402,7 +2879,7 @@
                 "label": "Toronto",
                 "displayPrice": 31.0,
                 "yesAsk": 46.0,
-                "noAsk": 61.0,
+                "noAsk": 63.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -2475,14 +2952,14 @@
                 "label": "Toronto",
                 "displayPrice": 17.0,
                 "yesAsk": 47.0,
-                "noAsk": 65.0,
+                "noAsk": 63.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "868d5ef7-2064-4543-9e77-aca59f69fe58",
                 "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": 98.0,
+                "yesAsk": 7.0,
+                "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
               }
@@ -2518,8 +2995,8 @@
                 "owner": "DEN",
                 "label": "Denver",
                 "displayPrice": 38.0,
-                "yesAsk": 53.0,
-                "noAsk": 59.0,
+                "yesAsk": 50.0,
+                "noAsk": 57.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -2527,8 +3004,8 @@
                 "owner": "TOR",
                 "label": "Toronto",
                 "displayPrice": 38.0,
-                "yesAsk": 48.0,
-                "noAsk": 62.0,
+                "yesAsk": 45.0,
+                "noAsk": 60.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -2575,24 +3052,24 @@
                 "id": "display-POR",
                 "owner": "POR",
                 "label": "Portland",
-                "displayPrice": 71.0,
-                "yesAsk": 71.0,
-                "noAsk": 32.0,
+                "displayPrice": 69.0,
+                "yesAsk": 70.0,
+                "noAsk": 33.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "display-tie",
                 "owner": "tie",
                 "label": "Tie",
-                "displayPrice": 3.0,
-                "yesAsk": 4.0,
+                "displayPrice": 2.0,
+                "yesAsk": 3.0,
                 "noAsk": 98.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "aa10d9d9-da2e-4068-953f-09b3df1b2eb5",
                 "label": "New Orleans",
-                "yesAsk": 28.0,
+                "yesAsk": 27.0,
                 "noAsk": 75.0,
                 "owner": "NOP",
                 "displayPrice": null
@@ -2619,7 +3096,7 @@
                 "id": "display-spread-POR-5p5",
                 "owner": "POR",
                 "label": "Portland wins by over 5.5 points",
-                "displayPrice": 47.0,
+                "displayPrice": 53.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -2661,6 +3138,33 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/new-orleans-vs-portland-1st-half-total-nov-29-2026/",
             "choices": [
               {
+                "id": "display-total-over-117p5",
+                "owner": "over",
+                "label": "Over 117.5 points",
+                "displayPrice": 49.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-119p5",
+                "owner": "over",
+                "label": "Over 119.5 points",
+                "displayPrice": 40.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-123p5",
+                "owner": "over",
+                "label": "Over 123.5 points",
+                "displayPrice": 32.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-total-over-129p5",
                 "owner": "over",
                 "label": "Over 129.5 points",
@@ -2681,7 +3185,7 @@
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 16,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           }
         },
@@ -2700,16 +3204,16 @@
               {
                 "id": "118f71e5-aa3d-4c81-a784-1654ab2a1de1",
                 "label": "New Orleans",
-                "yesAsk": 43.0,
-                "noAsk": 81.0,
+                "yesAsk": 39.0,
+                "noAsk": 78.0,
                 "owner": "NOP",
                 "displayPrice": null
               },
               {
                 "id": "53548cc1-9763-4306-9003-43bd272715c7",
                 "label": "Portland",
-                "yesAsk": 73.0,
-                "noAsk": 51.0,
+                "yesAsk": 72.0,
+                "noAsk": 44.0,
                 "owner": "POR",
                 "displayPrice": null
               }
@@ -2721,10 +3225,20 @@
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/new-orleans-vs-portland-2nd-half-spread-nov-29-2026/",
-            "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "choices": [
+              {
+                "id": "display-spread-NOP-9p5",
+                "owner": "NOP",
+                "label": "New Orleans wins by over 9.5 points",
+                "displayPrice": 6.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 14,
+            "expectedMinChoices": 15,
             "completeness": "partial"
           },
           "total": {
@@ -2745,8 +3259,17 @@
                 "owner": "POR",
                 "label": "Portland",
                 "displayPrice": 66.0,
-                "yesAsk": 64.0,
+                "yesAsk": 63.0,
                 "noAsk": 38.0,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-NOP",
+                "owner": "NOP",
+                "label": "New Orleans",
+                "displayPrice": 33.0,
+                "yesAsk": 33.0,
+                "noAsk": 70.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -2757,14 +3280,6 @@
                 "yesAsk": 5.0,
                 "noAsk": 97.0,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "7b921643-124f-40ec-991c-eec1efad07bc",
-                "label": "New Orleans",
-                "yesAsk": 31.0,
-                "noAsk": 71.0,
-                "owner": "NOP",
-                "displayPrice": null
               }
             ],
             "reason": null,
@@ -2806,7 +3321,7 @@
                 "id": "display-total-over-69p5",
                 "owner": "over",
                 "label": "Over 69.5 points",
-                "displayPrice": 8.0,
+                "displayPrice": 9.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -2827,8 +3342,8 @@
                 "owner": "POR",
                 "label": "Portland",
                 "displayPrice": 69.0,
-                "yesAsk": 61.0,
-                "noAsk": 48.0,
+                "yesAsk": 60.0,
+                "noAsk": 45.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -2836,15 +3351,15 @@
                 "owner": "NOP",
                 "label": "New Orleans",
                 "displayPrice": 21.0,
-                "yesAsk": 38.0,
-                "noAsk": 70.0,
+                "yesAsk": 37.0,
+                "noAsk": 68.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "0da207d6-97d2-4719-acf4-097bc25a877e",
                 "label": "Tie",
                 "yesAsk": 8.0,
-                "noAsk": 98.0,
+                "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
               }
@@ -2874,10 +3389,20 @@
           },
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/new-orleans-vs-portland-2nd-quarter-total-nov-29-2026/",
-            "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "choices": [
+              {
+                "id": "display-total-over-57p5",
+                "owner": "over",
+                "label": "Over 57.5 points",
+                "displayPrice": 53.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 8,
+            "expectedMinChoices": 9,
             "completeness": "partial"
           }
         },
@@ -2891,22 +3416,22 @@
                 "label": "Portland",
                 "displayPrice": 65.0,
                 "yesAsk": 61.0,
-                "noAsk": 46.0,
+                "noAsk": 47.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "1e323780-dce2-4991-8529-3f82284095bb",
                 "label": "Tie",
                 "yesAsk": 7.0,
-                "noAsk": 98.0,
+                "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
               },
               {
                 "id": "58ead55e-ceae-4130-b81f-f50e487c2332",
                 "label": "New Orleans",
-                "yesAsk": 40.0,
-                "noAsk": 68.0,
+                "yesAsk": 39.0,
+                "noAsk": 69.0,
                 "owner": "NOP",
                 "displayPrice": null
               }
@@ -2935,11 +3460,20 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-56p5",
+                "owner": "over",
+                "label": "Over 56.5 points",
+                "displayPrice": 43.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 9,
+            "expectedMinChoices": 10,
             "completeness": "partial"
           }
         },
@@ -2953,7 +3487,7 @@
                 "label": "New Orleans",
                 "displayPrice": 42.0,
                 "yesAsk": 39.0,
-                "noAsk": 68.0,
+                "noAsk": 67.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -2961,8 +3495,8 @@
                 "owner": "POR",
                 "label": "Portland",
                 "displayPrice": 41.0,
-                "yesAsk": 58.0,
-                "noAsk": 51.0,
+                "yesAsk": 57.0,
+                "noAsk": 48.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -3012,7 +3546,7 @@
                 "label": "Detroit",
                 "displayPrice": 59.0,
                 "yesAsk": 57.0,
-                "noAsk": 46.0,
+                "noAsk": 45.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -3020,8 +3554,8 @@
                 "owner": "ORL",
                 "label": "Orlando",
                 "displayPrice": 40.0,
-                "yesAsk": 40.0,
-                "noAsk": 61.0,
+                "yesAsk": 39.0,
+                "noAsk": 63.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -3030,7 +3564,7 @@
                 "label": "Tie",
                 "displayPrice": 3.0,
                 "yesAsk": 4.0,
-                "noAsk": 98.0,
+                "noAsk": 97.0,
                 "priceSource": "RH public event selection (indicative)"
               }
             ],
@@ -3046,7 +3580,7 @@
                 "id": "display-spread-DET-2p5",
                 "owner": "DET",
                 "label": "Detroit wins by over 2.5 points",
-                "displayPrice": 51.0,
+                "displayPrice": 48.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -3097,10 +3631,37 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/orlando-vs-detroit-1st-half-total-nov-29-2026/",
             "choices": [
               {
+                "id": "display-total-over-99p5",
+                "owner": "over",
+                "label": "Over 99.5 points",
+                "displayPrice": 71.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-total-over-101p5",
                 "owner": "over",
                 "label": "Over 101.5 points",
                 "displayPrice": 65.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-105p5",
+                "owner": "over",
+                "label": "Over 105.5 points",
+                "displayPrice": 54.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-119p5",
+                "owner": "over",
+                "label": "Over 119.5 points",
+                "displayPrice": 11.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -3117,7 +3678,7 @@
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 16,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           }
         },
@@ -3128,8 +3689,8 @@
               {
                 "id": "5afe26a7-251f-4020-88c4-8f352d7cf1f3",
                 "label": "Detroit",
-                "yesAsk": 70.0,
-                "noAsk": 65.0,
+                "yesAsk": 62.0,
+                "noAsk": 58.0,
                 "owner": "DET",
                 "displayPrice": null
               },
@@ -3144,8 +3705,8 @@
               {
                 "id": "3bb3e0ac-9770-433d-ac95-1af41a169ff2",
                 "label": "Orlando",
-                "yesAsk": 52.0,
-                "noAsk": 82.0,
+                "yesAsk": 44.0,
+                "noAsk": 72.0,
                 "owner": "ORL",
                 "displayPrice": null
               }
@@ -3181,8 +3742,17 @@
                 "owner": "DET",
                 "label": "Detroit",
                 "displayPrice": 52.0,
-                "yesAsk": 54.0,
-                "noAsk": 48.0,
+                "yesAsk": 53.0,
+                "noAsk": 49.0,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-ORL",
+                "owner": "ORL",
+                "label": "Orlando",
+                "displayPrice": 41.0,
+                "yesAsk": 41.0,
+                "noAsk": 61.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -3193,14 +3763,6 @@
                 "yesAsk": 6.0,
                 "noAsk": 96.0,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "e9f5c042-fe6c-4615-a869-faa4bd7bec8e",
-                "label": "Orlando",
-                "yesAsk": 41.0,
-                "noAsk": 61.0,
-                "owner": "ORL",
-                "displayPrice": null
               }
             ],
             "reason": null,
@@ -3215,7 +3777,25 @@
                 "id": "display-spread-DET-1p5",
                 "owner": "DET",
                 "label": "Detroit wins by over 1.5 points",
-                "displayPrice": 50.0,
+                "displayPrice": 46.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-ORL-1p5",
+                "owner": "ORL",
+                "label": "Orlando wins by over 1.5 points",
+                "displayPrice": 39.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-DET-3p5",
+                "owner": "DET",
+                "label": "Detroit wins by over 3.5 points",
+                "displayPrice": 35.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -3224,7 +3804,7 @@
                 "id": "display-spread-ORL-2p5",
                 "owner": "ORL",
                 "label": "Orlando wins by over 2.5 points",
-                "displayPrice": 27.0,
+                "displayPrice": 33.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -3234,24 +3814,6 @@
                 "owner": "DET",
                 "label": "Detroit wins by over 5.5 points",
                 "displayPrice": 19.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-spread-ORL-4p5",
-                "owner": "ORL",
-                "label": "Orlando wins by over 4.5 points",
-                "displayPrice": 17.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-spread-ORL-6p5",
-                "owner": "ORL",
-                "label": "Orlando wins by over 6.5 points",
-                "displayPrice": 7.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -3278,7 +3840,7 @@
                 "id": "display-total-over-50p5",
                 "owner": "over",
                 "label": "Over 50.5 points",
-                "displayPrice": 67.0,
+                "displayPrice": 66.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -3300,11 +3862,20 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-58p5",
+                "owner": "over",
+                "label": "Over 58.5 points",
+                "displayPrice": 29.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 12,
+            "expectedMinChoices": 13,
             "completeness": "partial"
           }
         },
@@ -3317,8 +3888,8 @@
                 "owner": "ORL",
                 "label": "Orlando",
                 "displayPrice": 31.0,
-                "yesAsk": 43.0,
-                "noAsk": 68.0,
+                "yesAsk": 44.0,
+                "noAsk": 67.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -3333,7 +3904,7 @@
                 "id": "9f632a86-7dbc-4240-a2cc-9251106daeb3",
                 "label": "Tie",
                 "yesAsk": 8.0,
-                "noAsk": 98.0,
+                "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
               }
@@ -3415,14 +3986,14 @@
                 "id": "f3cacae2-642f-495d-b3f1-e9e69799ef80",
                 "label": "Orlando",
                 "yesAsk": 44.0,
-                "noAsk": 70.0,
+                "noAsk": 67.0,
                 "owner": "ORL",
                 "displayPrice": null
               },
               {
                 "id": "61171410-cbb7-41ba-9eb7-22759a8fde4b",
                 "label": "Tie",
-                "yesAsk": 9.0,
+                "yesAsk": 8.0,
                 "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
@@ -3430,7 +4001,7 @@
               {
                 "id": "cc50ec0f-ef77-4733-9ab8-72e0deeb25d4",
                 "label": "Detroit",
-                "yesAsk": 57.0,
+                "yesAsk": 56.0,
                 "noAsk": 55.0,
                 "owner": "DET",
                 "displayPrice": null
@@ -3493,8 +4064,8 @@
               {
                 "id": "fc2c1414-eee4-4e6d-9eb9-879fd874feac",
                 "label": "Detroit",
-                "yesAsk": 55.0,
-                "noAsk": 54.0,
+                "yesAsk": 56.0,
+                "noAsk": 55.0,
                 "owner": "DET",
                 "displayPrice": null
               },
@@ -3650,23 +4221,23 @@
                 "owner": "tie",
                 "label": "Tie",
                 "displayPrice": 3.0,
-                "yesAsk": 3.0,
-                "noAsk": 98.0,
+                "yesAsk": 5.0,
+                "noAsk": 97.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "ce9b9182-5e91-4b29-b454-d66b69386f4c",
                 "label": "Minnesota",
                 "yesAsk": 66.0,
-                "noAsk": 36.0,
+                "noAsk": 38.0,
                 "owner": "MIN",
                 "displayPrice": null
               },
               {
                 "id": "97d56a4e-d9b1-40fb-a622-e12f5aee0130",
                 "label": "Sacramento",
-                "yesAsk": 31.0,
-                "noAsk": 72.0,
+                "yesAsk": 32.0,
+                "noAsk": 71.0,
                 "owner": "SAC",
                 "displayPrice": null
               }
@@ -3683,7 +4254,7 @@
                 "id": "display-spread-MIN-4p5",
                 "owner": "MIN",
                 "label": "Minnesota wins by over 4.5 points",
-                "displayPrice": 48.0,
+                "displayPrice": 51.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -3693,6 +4264,15 @@
                 "owner": "SAC",
                 "label": "Sacramento wins by over 3.5 points",
                 "displayPrice": 19.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-MIN-14p5",
+                "owner": "MIN",
+                "label": "Minnesota wins by over 14.5 points",
+                "displayPrice": 17.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -3714,15 +4294,6 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-spread-MIN-14p5",
-                "owner": "MIN",
-                "label": "Minnesota wins by over 14.5 points",
-                "displayPrice": 7.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
@@ -3733,6 +4304,15 @@
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/minnesota-vs-sacramento-1st-half-total-nov-29-2026/",
             "choices": [
+              {
+                "id": "display-total-over-104p5",
+                "owner": "over",
+                "label": "Over 104.5 points",
+                "displayPrice": 60.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
               {
                 "id": "display-total-over-108p5",
                 "owner": "over",
@@ -3768,15 +4348,6 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-total-over-120p5",
-                "owner": "over",
-                "label": "Over 120.5 points",
-                "displayPrice": 7.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
@@ -3792,7 +4363,7 @@
               {
                 "id": "66f285db-be6a-472b-ade1-3c8b2b1ab148",
                 "label": "Minnesota",
-                "yesAsk": 79.0,
+                "yesAsk": 70.0,
                 "noAsk": 59.0,
                 "owner": "MIN",
                 "displayPrice": null
@@ -3801,14 +4372,14 @@
                 "id": "4c1d22f6-cee0-4a15-b79e-b6c102e10eb0",
                 "label": "Sacramento",
                 "yesAsk": 53.0,
-                "noAsk": 90.0,
+                "noAsk": 82.0,
                 "owner": "SAC",
                 "displayPrice": null
               },
               {
                 "id": "31367d06-9ca6-49cf-ad64-2b196c448f08",
                 "label": "Tie",
-                "yesAsk": 8.0,
+                "yesAsk": 7.0,
                 "noAsk": null,
                 "owner": "tie",
                 "displayPrice": null
@@ -3845,8 +4416,8 @@
                 "owner": "MIN",
                 "label": "Minnesota",
                 "displayPrice": 65.0,
-                "yesAsk": 61.0,
-                "noAsk": 41.0,
+                "yesAsk": 60.0,
+                "noAsk": 42.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -3854,7 +4425,7 @@
                 "owner": "tie",
                 "label": "Tie",
                 "displayPrice": 7.0,
-                "yesAsk": 6.0,
+                "yesAsk": 5.0,
                 "noAsk": 97.0,
                 "priceSource": "RH public event selection (indicative)"
               },
@@ -3862,7 +4433,7 @@
                 "id": "8f733eba-236c-4e27-9fb1-7c9a05c3484e",
                 "label": "Sacramento",
                 "yesAsk": 34.0,
-                "noAsk": 68.0,
+                "noAsk": 67.0,
                 "owner": "SAC",
                 "displayPrice": null
               }
@@ -3942,7 +4513,7 @@
                 "id": "display-total-over-64p5",
                 "owner": "over",
                 "label": "Over 64.5 points",
-                "displayPrice": 6.0,
+                "displayPrice": 9.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -3964,14 +4535,14 @@
                 "label": "Sacramento",
                 "displayPrice": 28.0,
                 "yesAsk": 40.0,
-                "noAsk": 71.0,
+                "noAsk": 69.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "cab5eca2-76ac-4c15-85d5-cf7e9ba189d1",
                 "label": "Tie",
                 "yesAsk": 8.0,
-                "noAsk": 98.0,
+                "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
               },
@@ -4045,14 +4616,14 @@
                 "label": "Sacramento",
                 "displayPrice": 28.0,
                 "yesAsk": 39.0,
-                "noAsk": 75.0,
+                "noAsk": 72.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "fd826dbb-86a1-44d7-a52a-1fe216f0d5bc",
                 "label": "Minnesota",
-                "yesAsk": 63.0,
-                "noAsk": 49.0,
+                "yesAsk": 64.0,
+                "noAsk": 47.0,
                 "owner": "MIN",
                 "displayPrice": null
               },
@@ -4060,7 +4631,7 @@
                 "id": "7f80ad6d-39ab-4d94-a1af-0951e5d38967",
                 "label": "Tie",
                 "yesAsk": 8.0,
-                "noAsk": 98.0,
+                "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
               }
@@ -4089,11 +4660,20 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-63p5",
+                "owner": "over",
+                "label": "Over 63.5 points",
+                "displayPrice": 27.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 9,
+            "expectedMinChoices": 10,
             "completeness": "partial"
           }
         },
@@ -4112,8 +4692,8 @@
               {
                 "id": "515df260-4653-4bff-ab39-04a20a1d3ee2",
                 "label": "Tie",
-                "yesAsk": 9.0,
-                "noAsk": 98.0,
+                "yesAsk": 8.0,
+                "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
               },
@@ -4121,7 +4701,7 @@
                 "id": "2672eb16-0862-4433-9056-05b31e17d63d",
                 "label": "Sacramento",
                 "yesAsk": 44.0,
-                "noAsk": 71.0,
+                "noAsk": 68.0,
                 "owner": "SAC",
                 "displayPrice": null
               }
