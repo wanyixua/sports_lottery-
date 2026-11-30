@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "capturedAt": "2026-11-30T15:51:41+00:00",
+  "capturedAt": "2026-11-30T18:44:24+00:00",
   "source": "RH public event pages; displayPrice is INDICATIVE, yesAsk/noAsk only when verified",
   "games": [
     {
@@ -16,14 +16,14 @@
                 "label": "Detroit",
                 "displayPrice": 47.0,
                 "yesAsk": 52.0,
-                "noAsk": 50.0,
+                "noAsk": 49.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "display-DEN",
                 "owner": "DEN",
                 "label": "Denver",
-                "displayPrice": 46.0,
+                "displayPrice": 45.0,
                 "yesAsk": 45.0,
                 "noAsk": 57.0,
                 "priceSource": "RH public event selection (indicative)"
@@ -50,7 +50,7 @@
                 "id": "display-spread-DET-1p5",
                 "owner": "DET",
                 "label": "Detroit wins by over 1.5 points",
-                "displayPrice": 35.0,
+                "displayPrice": 48.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -81,11 +81,20 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-DET-15p5",
+                "owner": "DET",
+                "label": "Detroit wins by over 15.5 points",
+                "displayPrice": 5.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 18,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           },
           "total": {
@@ -104,7 +113,7 @@
                 "id": "display-total-over-101p5",
                 "owner": "over",
                 "label": "Over 101.5 points",
-                "displayPrice": 59.0,
+                "displayPrice": 65.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -119,19 +128,19 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "display-total-over-115p5",
+                "id": "display-total-over-107p5",
                 "owner": "over",
-                "label": "Over 115.5 points",
-                "displayPrice": 15.0,
+                "label": "Over 107.5 points",
+                "displayPrice": 47.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "display-total-over-117p5",
+                "id": "display-total-over-111p5",
                 "owner": "over",
-                "label": "Over 117.5 points",
-                "displayPrice": 11.0,
+                "label": "Over 111.5 points",
+                "displayPrice": 34.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -153,29 +162,14 @@
                 "label": "Detroit",
                 "displayPrice": 53.0,
                 "yesAsk": 52.0,
-                "noAsk": 57.0,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "22f6dadf-6ea1-4d58-800f-ed20c76f9985",
-                "label": "Denver",
-                "yesAsk": 50.0,
-                "noAsk": 56.0,
-                "owner": "DEN",
-                "displayPrice": null
-              },
-              {
-                "id": "ae8cddc7-e47f-40b8-809b-dfe31e62edb1",
-                "label": "Tie",
-                "yesAsk": 6.0,
-                "noAsk": 97.0,
-                "owner": "tie",
-                "displayPrice": null
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
@@ -216,11 +210,20 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-DEN-12p5",
+                "owner": "DEN",
+                "label": "Denver wins by over 12.5 points",
+                "displayPrice": 6.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 18,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           },
           "total": {
@@ -248,7 +251,7 @@
                 "id": "display-total-over-113p5",
                 "owner": "over",
                 "label": "Over 113.5 points",
-                "displayPrice": 46.0,
+                "displayPrice": 48.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -257,7 +260,16 @@
                 "id": "display-total-over-123p5",
                 "owner": "over",
                 "label": "Over 123.5 points",
-                "displayPrice": 22.0,
+                "displayPrice": 17.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-127p5",
+                "owner": "over",
+                "label": "Over 127.5 points",
+                "displayPrice": 11.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -265,7 +277,7 @@
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 18,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           }
         },
@@ -279,16 +291,17 @@
                 "label": "Detroit",
                 "displayPrice": 55.0,
                 "yesAsk": 49.0,
-                "noAsk": 53.0,
-                "priceSource": "RH public event selection (indicative)"
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               },
               {
                 "id": "display-DEN",
                 "owner": "DEN",
                 "label": "Denver",
                 "displayPrice": 46.0,
-                "yesAsk": 46.0,
-                "noAsk": 55.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -296,8 +309,8 @@
                 "owner": "tie",
                 "label": "Tie",
                 "displayPrice": 8.0,
-                "yesAsk": 6.0,
-                "noAsk": 96.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               }
             ],
@@ -326,21 +339,30 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-DET-11p5",
+                "owner": "DET",
+                "label": "Detroit wins by over 11.5 points",
+                "displayPrice": 17.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 10,
+            "expectedMinChoices": 11,
             "completeness": "partial"
           },
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/denver-vs-detroit-1st-quarter-total-nov-30-2026/",
             "choices": [
               {
-                "id": "display-total-over-41p5",
+                "id": "display-total-over-47p5",
                 "owner": "over",
-                "label": "Over 41.5 points",
-                "displayPrice": 98.0,
+                "label": "Over 47.5 points",
+                "displayPrice": 74.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -349,7 +371,25 @@
                 "id": "display-total-over-51p5",
                 "owner": "over",
                 "label": "Over 51.5 points",
-                "displayPrice": 62.0,
+                "displayPrice": 56.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-53p5",
+                "owner": "over",
+                "label": "Over 53.5 points",
+                "displayPrice": 49.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-59p5",
+                "owner": "over",
+                "label": "Over 59.5 points",
+                "displayPrice": 24.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -358,16 +398,7 @@
                 "id": "display-total-over-61p5",
                 "owner": "over",
                 "label": "Over 61.5 points",
-                "displayPrice": 13.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-total-over-63p5",
-                "owner": "over",
-                "label": "Over 63.5 points",
-                "displayPrice": 6.0,
+                "displayPrice": 14.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -375,7 +406,7 @@
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 12,
+            "expectedMinChoices": 13,
             "completeness": "partial"
           }
         },
@@ -416,17 +447,45 @@
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/denver-vs-detroit-2nd-quarter-spread-nov-30-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
           },
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/denver-vs-detroit-2nd-quarter-total-nov-30-2026/",
-            "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "choices": [
+              {
+                "id": "display-total-over-60p5",
+                "owner": "over",
+                "label": "Over 60.5 points",
+                "displayPrice": 14.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-62p5",
+                "owner": "over",
+                "label": "Over 62.5 points",
+                "displayPrice": 10.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-64p5",
+                "owner": "over",
+                "label": "Over 64.5 points",
+                "displayPrice": 10.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 8,
+            "expectedMinChoices": 11,
             "completeness": "partial"
           }
         },
@@ -439,36 +498,21 @@
                 "owner": "DET",
                 "label": "Detroit",
                 "displayPrice": 54.0,
-                "yesAsk": 53.0,
-                "noAsk": 53.0,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "96f0783d-af33-454e-a2f1-cc2fbdfac8c2",
-                "label": "Denver",
-                "yesAsk": 46.0,
-                "noAsk": 57.0,
-                "owner": "DEN",
-                "displayPrice": null
-              },
-              {
-                "id": "61af14af-0ded-4fd5-8a89-dc418c45c45b",
-                "label": "Tie",
-                "yesAsk": 7.0,
-                "noAsk": 97.0,
-                "owner": "tie",
-                "displayPrice": null
+                "yesAsk": 52.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/denver-vs-detroit-3rd-quarter-spread-nov-30-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -501,7 +545,7 @@
                 "owner": "DEN",
                 "label": "Denver",
                 "displayPrice": 38.0,
-                "yesAsk": 49.0,
+                "yesAsk": 46.0,
                 "noAsk": 55.0,
                 "priceSource": "RH public event selection (indicative)"
               },
@@ -509,7 +553,7 @@
                 "id": "ef8e2340-c35d-49cb-b2ed-10349c8f9d3e",
                 "label": "Detroit",
                 "yesAsk": 51.0,
-                "noAsk": 60.0,
+                "noAsk": 58.0,
                 "owner": "DET",
                 "displayPrice": null
               },
@@ -539,6 +583,15 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/denver-vs-detroit-4th-quarter-total-nov-30-2026/",
             "choices": [
               {
+                "id": "display-total-over-64p5",
+                "owner": "over",
+                "label": "Over 64.5 points",
+                "displayPrice": 9.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-total-over-62p5",
                 "owner": "over",
                 "label": "Over 62.5 points",
@@ -550,7 +603,7 @@
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 9,
+            "expectedMinChoices": 10,
             "completeness": "partial"
           }
         }
@@ -568,17 +621,18 @@
                 "owner": "CHA",
                 "label": "Charlotte",
                 "displayPrice": 52.0,
-                "yesAsk": 56.0,
-                "noAsk": 47.0,
-                "priceSource": "RH public event selection (indicative)"
+                "yesAsk": 54.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               },
               {
                 "id": "display-WAS",
                 "owner": "WAS",
                 "label": "Washington",
                 "displayPrice": 43.0,
-                "yesAsk": 42.0,
-                "noAsk": 60.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -586,8 +640,8 @@
                 "owner": "tie",
                 "label": "Tie",
                 "displayPrice": 3.0,
-                "yesAsk": 5.0,
-                "noAsk": 97.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               }
             ],
@@ -603,7 +657,7 @@
                 "id": "display-spread-CHA-1p5",
                 "owner": "CHA",
                 "label": "Charlotte wins by over 1.5 points",
-                "displayPrice": 47.0,
+                "displayPrice": 50.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -612,7 +666,16 @@
                 "id": "display-spread-CHA-3p5",
                 "owner": "CHA",
                 "label": "Charlotte wins by over 3.5 points",
-                "displayPrice": 40.0,
+                "displayPrice": 41.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-WAS-1p5",
+                "owner": "WAS",
+                "label": "Washington wins by over 1.5 points",
+                "displayPrice": 35.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -627,19 +690,10 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "display-spread-WAS-6p5",
-                "owner": "WAS",
-                "label": "Washington wins by over 6.5 points",
-                "displayPrice": 21.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-spread-CHA-13p5",
+                "id": "display-spread-CHA-9p5",
                 "owner": "CHA",
-                "label": "Charlotte wins by over 13.5 points",
-                "displayPrice": 10.0,
+                "label": "Charlotte wins by over 9.5 points",
+                "displayPrice": 25.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -654,15 +708,6 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-charlotte-1st-half-total-nov-30-2026/",
             "choices": [
               {
-                "id": "display-total-over-96p5",
-                "owner": "over",
-                "label": "Over 96.5 points",
-                "displayPrice": 93.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
                 "id": "display-total-over-98p5",
                 "owner": "over",
                 "label": "Over 98.5 points",
@@ -672,10 +717,19 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
+                "id": "display-total-over-100p5",
+                "owner": "over",
+                "label": "Over 100.5 points",
+                "displayPrice": 81.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-total-over-102p5",
                 "owner": "over",
                 "label": "Over 102.5 points",
-                "displayPrice": 71.0,
+                "displayPrice": 74.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -710,49 +764,107 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-charlotte-2nd-half-winner-nov-30-2026/",
             "choices": [
               {
-                "id": "25255c63-502d-447d-84ac-ade41ebc09a0",
-                "label": "Washington",
-                "yesAsk": 52.0,
-                "noAsk": 67.0,
-                "owner": "WAS",
-                "displayPrice": null
-              },
-              {
-                "id": "63d5f274-54f2-48ad-932d-3db35be3fa28",
+                "id": "visible-ticket-CHA",
                 "label": "Charlotte",
-                "yesAsk": 61.0,
-                "noAsk": 53.0,
-                "owner": "CHA",
-                "displayPrice": null
-              },
-              {
-                "id": "4308de48-75ad-4621-942f-ed3009f21f38",
-                "label": "Tie",
-                "yesAsk": 10.0,
+                "yesAsk": 57.0,
                 "noAsk": null,
-                "owner": "tie",
+                "owner": "CHA",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-charlotte-2nd-half-spread-nov-30-2026/",
-            "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "choices": [
+              {
+                "id": "display-spread-WAS-6p5",
+                "owner": "WAS",
+                "label": "Washington wins by over 6.5 points",
+                "displayPrice": 20.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-WAS-8p5",
+                "owner": "WAS",
+                "label": "Washington wins by over 8.5 points",
+                "displayPrice": 13.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-WAS-12p5",
+                "owner": "WAS",
+                "label": "Washington wins by over 12.5 points",
+                "displayPrice": 6.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 14,
+            "expectedMinChoices": 17,
             "completeness": "partial"
           },
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-charlotte-2nd-half-total-nov-30-2026/",
-            "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "choices": [
+              {
+                "id": "display-total-over-89p5",
+                "owner": "over",
+                "label": "Over 89.5 points",
+                "displayPrice": 93.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-91p5",
+                "owner": "over",
+                "label": "Over 91.5 points",
+                "displayPrice": 90.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-115p5",
+                "owner": "over",
+                "label": "Over 115.5 points",
+                "displayPrice": 18.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-117p5",
+                "owner": "over",
+                "label": "Over 117.5 points",
+                "displayPrice": 12.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-119p5",
+                "owner": "over",
+                "label": "Over 119.5 points",
+                "displayPrice": 11.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 14,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           }
         },
@@ -766,16 +878,17 @@
                 "label": "Charlotte",
                 "displayPrice": 49.0,
                 "yesAsk": 51.0,
-                "noAsk": 50.0,
-                "priceSource": "RH public event selection (indicative)"
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               },
               {
                 "id": "display-WAS",
                 "owner": "WAS",
                 "label": "Washington",
                 "displayPrice": 43.0,
-                "yesAsk": 43.0,
-                "noAsk": 58.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -783,8 +896,8 @@
                 "owner": "tie",
                 "label": "Tie",
                 "displayPrice": 8.0,
-                "yesAsk": 5.0,
-                "noAsk": 97.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               }
             ],
@@ -801,6 +914,15 @@
                 "owner": "CHA",
                 "label": "Charlotte wins by over 1.5 points",
                 "displayPrice": 49.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-WAS-8p5",
+                "owner": "WAS",
+                "label": "Washington wins by over 8.5 points",
+                "displayPrice": 10.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -826,7 +948,7 @@
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 11,
+            "expectedMinChoices": 12,
             "completeness": "partial"
           },
           "total": {
@@ -889,39 +1011,23 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-charlotte-2nd-quarter-winner-nov-30-2026/",
             "choices": [
               {
-                "id": "96c88efd-963e-4e8d-b0ed-32b7183cc487",
+                "id": "visible-ticket-CHA",
                 "label": "Charlotte",
-                "yesAsk": 54.0,
-                "noAsk": 52.0,
+                "yesAsk": 55.0,
+                "noAsk": null,
                 "owner": "CHA",
-                "displayPrice": null
-              },
-              {
-                "id": "2d3ca3c9-c779-4b53-b190-94c67b23f28e",
-                "label": "Washington",
-                "yesAsk": 47.0,
-                "noAsk": 59.0,
-                "owner": "WAS",
-                "displayPrice": null
-              },
-              {
-                "id": "8b42b371-cf13-433b-971d-0481a84c2d0d",
-                "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": 97.0,
-                "owner": "tie",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-charlotte-2nd-quarter-spread-nov-30-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -968,33 +1074,17 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-charlotte-3rd-quarter-winner-nov-30-2026/",
             "choices": [
               {
-                "id": "1cd47171-b893-4758-87ea-bdc3117b9a35",
-                "label": "Washington",
-                "yesAsk": 47.0,
-                "noAsk": 60.0,
-                "owner": "WAS",
-                "displayPrice": null
-              },
-              {
-                "id": "4af5e0ee-5cc0-4dca-8963-7ec79b852b62",
-                "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": 97.0,
-                "owner": "tie",
-                "displayPrice": null
-              },
-              {
-                "id": "fe142dc5-3167-4ea0-a9da-8d24e5ee7295",
+                "id": "visible-ticket-CHA",
                 "label": "Charlotte",
                 "yesAsk": 55.0,
-                "noAsk": 51.0,
+                "noAsk": null,
                 "owner": "CHA",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
@@ -1066,39 +1156,23 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-charlotte-4th-quarter-winner-nov-30-2026/",
             "choices": [
               {
-                "id": "f3d9d836-7834-49d6-8fb0-6a13487e0f45",
-                "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": 97.0,
-                "owner": "tie",
-                "displayPrice": null
-              },
-              {
-                "id": "484ee711-3ca3-400b-9508-f3a2e9774f28",
+                "id": "visible-ticket-CHA",
                 "label": "Charlotte",
-                "yesAsk": 53.0,
-                "noAsk": 56.0,
+                "yesAsk": 54.0,
+                "noAsk": null,
                 "owner": "CHA",
-                "displayPrice": null
-              },
-              {
-                "id": "bc973e19-f0b3-4356-a5fe-1d47c0e62a1a",
-                "label": "Washington",
-                "yesAsk": 49.0,
-                "noAsk": 63.0,
-                "owner": "WAS",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-charlotte-4th-quarter-spread-nov-30-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -1252,8 +1326,8 @@
                 "owner": "OKC",
                 "label": "Oklahoma City",
                 "displayPrice": 66.0,
-                "yesAsk": 66.0,
-                "noAsk": 35.0,
+                "yesAsk": 67.0,
+                "noAsk": 36.0,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -1283,6 +1357,15 @@
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/oklahoma-city-vs-brooklyn-1st-half-spread-nov-30-2026/",
             "choices": [
+              {
+                "id": "display-spread-OKC-1p5",
+                "owner": "OKC",
+                "label": "Oklahoma City wins by over 1.5 points",
+                "displayPrice": 63.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
               {
                 "id": "display-spread-OKC-4p5",
                 "owner": "OKC",
@@ -1318,15 +1401,6 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-spread-BKN-7p5",
-                "owner": "BKN",
-                "label": "Brooklyn wins by over 7.5 points",
-                "displayPrice": 10.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
@@ -1341,7 +1415,7 @@
                 "id": "display-total-over-103p5",
                 "owner": "over",
                 "label": "Over 103.5 points",
-                "displayPrice": 63.0,
+                "displayPrice": 64.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1356,10 +1430,28 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
+                "id": "display-total-over-109p5",
+                "owner": "over",
+                "label": "Over 109.5 points",
+                "displayPrice": 50.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-113p5",
+                "owner": "over",
+                "label": "Over 113.5 points",
+                "displayPrice": 33.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-total-over-117p5",
                 "owner": "over",
                 "label": "Over 117.5 points",
-                "displayPrice": 14.0,
+                "displayPrice": 19.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1367,7 +1459,7 @@
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 17,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           }
         },
@@ -1381,29 +1473,14 @@
                 "label": "Oklahoma City",
                 "displayPrice": 70.0,
                 "yesAsk": 64.0,
-                "noAsk": 46.0,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "1d52a0c8-5e18-4842-b7d6-4875837e59eb",
-                "label": "Brooklyn",
-                "yesAsk": 40.0,
-                "noAsk": 73.0,
-                "owner": "BKN",
-                "displayPrice": null
-              },
-              {
-                "id": "d4a43259-955d-44f3-bc36-c4a74f6c1fbb",
-                "label": "Tie",
-                "yesAsk": 8.0,
                 "noAsk": null,
-                "owner": "tie",
-                "displayPrice": null
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
@@ -1428,6 +1505,24 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
+                "id": "display-spread-BKN-7p5",
+                "owner": "BKN",
+                "label": "Brooklyn wins by over 7.5 points",
+                "displayPrice": 10.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-OKC-14p5",
+                "owner": "OKC",
+                "label": "Oklahoma City wins by over 14.5 points",
+                "displayPrice": 9.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-spread-BKN-5p5",
                 "owner": "BKN",
                 "label": "Brooklyn wins by over 5.5 points",
@@ -1439,7 +1534,7 @@
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 17,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           },
           "total": {
@@ -1524,7 +1619,16 @@
                 "id": "display-spread-OKC-1p5",
                 "owner": "OKC",
                 "label": "Oklahoma City wins by over 1.5 points",
-                "displayPrice": 53.0,
+                "displayPrice": 59.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-OKC-2p5",
+                "owner": "OKC",
+                "label": "Oklahoma City wins by over 2.5 points",
+                "displayPrice": 51.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1533,7 +1637,16 @@
                 "id": "display-spread-BKN-1p5",
                 "owner": "BKN",
                 "label": "Brooklyn wins by over 1.5 points",
-                "displayPrice": 30.0,
+                "displayPrice": 33.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-OKC-8p5",
+                "owner": "OKC",
+                "label": "Oklahoma City wins by over 8.5 points",
+                "displayPrice": 22.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1546,20 +1659,11 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-spread-OKC-12p5",
-                "owner": "OKC",
-                "label": "Oklahoma City wins by over 12.5 points",
-                "displayPrice": 7.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 12,
+            "expectedMinChoices": 13,
             "completeness": "partial"
           },
           "total": {
@@ -1624,7 +1728,7 @@
               {
                 "id": "a6c14202-7dc2-424f-b545-fd3b9f54e8e3",
                 "label": "Brooklyn",
-                "yesAsk": 41.0,
+                "yesAsk": 40.0,
                 "noAsk": 66.0,
                 "owner": "BKN",
                 "displayPrice": null
@@ -1641,7 +1745,7 @@
                 "id": "003c3466-7339-410a-a3a6-2421477dbec9",
                 "label": "Oklahoma City",
                 "yesAsk": 61.0,
-                "noAsk": 46.0,
+                "noAsk": 45.0,
                 "owner": "OKC",
                 "displayPrice": null
               }
@@ -1653,10 +1757,20 @@
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/oklahoma-city-vs-brooklyn-2nd-quarter-spread-nov-30-2026/",
-            "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "choices": [
+              {
+                "id": "display-spread-OKC-2p5",
+                "owner": "OKC",
+                "label": "Oklahoma City wins by over 2.5 points",
+                "displayPrice": 47.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 8,
+            "expectedMinChoices": 9,
             "completeness": "partial"
           },
           "total": {
@@ -1675,7 +1789,7 @@
                 "id": "display-total-over-52p5",
                 "owner": "over",
                 "label": "Over 52.5 points",
-                "displayPrice": 56.0,
+                "displayPrice": 57.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1684,7 +1798,7 @@
                 "id": "display-total-over-54p5",
                 "owner": "over",
                 "label": "Over 54.5 points",
-                "displayPrice": 38.0,
+                "displayPrice": 47.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1729,15 +1843,15 @@
               {
                 "id": "31bc7018-f95c-4ba4-8ae1-3df646bd88cf",
                 "label": "Brooklyn",
-                "yesAsk": 40.0,
-                "noAsk": 67.0,
+                "yesAsk": 38.0,
+                "noAsk": 68.0,
                 "owner": "BKN",
                 "displayPrice": null
               },
               {
                 "id": "63db98e9-4b18-44cf-bd9f-a11d1bb4fe19",
                 "label": "Oklahoma City",
-                "yesAsk": 62.0,
+                "yesAsk": 64.0,
                 "noAsk": 43.0,
                 "owner": "OKC",
                 "displayPrice": null
@@ -1770,6 +1884,15 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
+                "id": "display-spread-OKC-10p5",
+                "owner": "OKC",
+                "label": "Oklahoma City wins by over 10.5 points",
+                "displayPrice": 11.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-spread-BKN-7p5",
                 "owner": "BKN",
                 "label": "Brooklyn wins by over 7.5 points",
@@ -1790,7 +1913,7 @@
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 12,
+            "expectedMinChoices": 13,
             "completeness": "partial"
           },
           "total": {
@@ -1853,33 +1976,17 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/oklahoma-city-vs-brooklyn-4th-quarter-winner-nov-30-2026/",
             "choices": [
               {
-                "id": "4ebc6aae-c18e-4c74-853e-f9cf65633101",
-                "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": 97.0,
-                "owner": "tie",
-                "displayPrice": null
-              },
-              {
-                "id": "3df95729-6394-4b31-9211-44a4cc5f8dd5",
-                "label": "Oklahoma City",
-                "yesAsk": 57.0,
-                "noAsk": 50.0,
-                "owner": "OKC",
-                "displayPrice": null
-              },
-              {
-                "id": "5e6507f9-432c-4b38-94ac-2f62427ea2b9",
+                "id": "visible-ticket-BKN",
                 "label": "Brooklyn",
-                "yesAsk": 45.0,
-                "noAsk": 67.0,
+                "yesAsk": 46.0,
+                "noAsk": null,
                 "owner": "BKN",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
@@ -1895,6 +2002,15 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
+                "id": "display-spread-OKC-5p5",
+                "owner": "OKC",
+                "label": "Oklahoma City wins by over 5.5 points",
+                "displayPrice": 30.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-spread-BKN-2p5",
                 "owner": "BKN",
                 "label": "Brooklyn wins by over 2.5 points",
@@ -1904,28 +2020,19 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
+                "id": "display-spread-OKC-7p5",
+                "owner": "OKC",
+                "label": "Oklahoma City wins by over 7.5 points",
+                "displayPrice": 22.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-spread-BKN-4p5",
                 "owner": "BKN",
                 "label": "Brooklyn wins by over 4.5 points",
                 "displayPrice": 21.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-spread-BKN-6p5",
-                "owner": "BKN",
-                "label": "Brooklyn wins by over 6.5 points",
-                "displayPrice": 14.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-spread-OKC-9p5",
-                "owner": "OKC",
-                "label": "Oklahoma City wins by over 9.5 points",
-                "displayPrice": 12.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -2004,32 +2111,25 @@
                 "id": "display-BOS",
                 "owner": "BOS",
                 "label": "Boston",
-                "displayPrice": 54.0,
+                "displayPrice": 53.0,
                 "yesAsk": 53.0,
-                "noAsk": 49.0,
-                "priceSource": "RH public event selection (indicative)"
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               },
               {
                 "id": "display-tie",
                 "owner": "tie",
                 "label": "Tie",
                 "displayPrice": 3.0,
-                "yesAsk": 4.0,
-                "noAsk": 97.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "113da161-4178-4d8c-b2db-005bef019a2b",
-                "label": "Dallas",
-                "yesAsk": 44.0,
-                "noAsk": 58.0,
-                "owner": "DAL",
-                "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 2,
             "completeness": "unverified"
           },
           "spread": {
@@ -2039,7 +2139,7 @@
                 "id": "display-spread-BOS-1p5",
                 "owner": "BOS",
                 "label": "Boston wins by over 1.5 points",
-                "displayPrice": 50.0,
+                "displayPrice": 49.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -2090,19 +2190,37 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/boston-vs-dallas-1st-half-total-nov-30-2026/",
             "choices": [
               {
-                "id": "display-total-over-102p5",
+                "id": "display-total-over-104p5",
                 "owner": "over",
-                "label": "Over 102.5 points",
-                "displayPrice": 76.0,
+                "label": "Over 104.5 points",
+                "displayPrice": 73.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "display-total-over-104p5",
+                "id": "display-total-over-106p5",
                 "owner": "over",
-                "label": "Over 104.5 points",
-                "displayPrice": 71.0,
+                "label": "Over 106.5 points",
+                "displayPrice": 67.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-112p5",
+                "owner": "over",
+                "label": "Over 112.5 points",
+                "displayPrice": 52.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-124p5",
+                "owner": "over",
+                "label": "Over 124.5 points",
+                "displayPrice": 18.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -2119,7 +2237,7 @@
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 17,
+            "expectedMinChoices": 19,
             "completeness": "partial"
           }
         },
@@ -2152,16 +2270,43 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-BOS-9p5",
+                "owner": "BOS",
+                "label": "Boston wins by over 9.5 points",
+                "displayPrice": 19.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 15,
+            "expectedMinChoices": 16,
             "completeness": "partial"
           },
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/boston-vs-dallas-2nd-half-total-nov-30-2026/",
             "choices": [
+              {
+                "id": "display-total-over-92p5",
+                "owner": "over",
+                "label": "Over 92.5 points",
+                "displayPrice": 94.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-108p5",
+                "owner": "over",
+                "label": "Over 108.5 points",
+                "displayPrice": 44.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
               {
                 "id": "display-total-over-116p5",
                 "owner": "over",
@@ -2174,7 +2319,7 @@
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 15,
+            "expectedMinChoices": 17,
             "completeness": "partial"
           }
         },
@@ -2186,16 +2331,25 @@
                 "id": "display-BOS",
                 "owner": "BOS",
                 "label": "Boston",
-                "displayPrice": 49.0,
+                "displayPrice": 52.0,
                 "yesAsk": 52.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
+              },
+              {
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 6.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 1,
+            "expectedMinChoices": 2,
             "completeness": "unverified"
           },
           "spread": {
@@ -2218,10 +2372,29 @@
           },
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/boston-vs-dallas-1st-quarter-total-nov-30-2026/",
-            "choices": [],
-            "reason": "Ambiguous embedded event contract groups",
+            "choices": [
+              {
+                "id": "display-total-over-51p5",
+                "owner": "over",
+                "label": "Over 51.5 points",
+                "displayPrice": 73.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-55p5",
+                "owner": "over",
+                "label": "Over 55.5 points",
+                "displayPrice": 54.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 8,
+            "expectedMinChoices": 10,
             "completeness": "partial"
           }
         },
@@ -2232,15 +2405,15 @@
               {
                 "id": "eb1a4d68-1602-4c61-8da8-7352cea6da92",
                 "label": "Boston",
-                "yesAsk": 53.0,
-                "noAsk": 53.0,
+                "yesAsk": 52.0,
+                "noAsk": 54.0,
                 "owner": "BOS",
                 "displayPrice": null
               },
               {
                 "id": "05501b32-9b28-4341-8dc4-28f8c3a66889",
                 "label": "Dallas",
-                "yesAsk": 48.0,
+                "yesAsk": 49.0,
                 "noAsk": 58.0,
                 "owner": "DAL",
                 "displayPrice": null
@@ -2281,6 +2454,15 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/boston-vs-dallas-2nd-quarter-total-nov-30-2026/",
             "choices": [
               {
+                "id": "display-total-over-48p5",
+                "owner": "over",
+                "label": "Over 48.5 points",
+                "displayPrice": 78.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-total-over-50p5",
                 "owner": "over",
                 "label": "Over 50.5 points",
@@ -2301,7 +2483,7 @@
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 10,
+            "expectedMinChoices": 11,
             "completeness": "partial"
           }
         },
@@ -2310,39 +2492,23 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/boston-vs-dallas-3rd-quarter-winner-nov-30-2026/",
             "choices": [
               {
-                "id": "b6639ac0-c562-4177-a70e-44f9892ba717",
-                "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": 97.0,
-                "owner": "tie",
-                "displayPrice": null
-              },
-              {
-                "id": "b2bcbd82-4a7d-48c5-9c58-b50395cdab3c",
+                "id": "visible-ticket-BOS",
                 "label": "Boston",
-                "yesAsk": 53.0,
-                "noAsk": 51.0,
+                "yesAsk": 52.0,
+                "noAsk": null,
                 "owner": "BOS",
-                "displayPrice": null
-              },
-              {
-                "id": "822b8012-e28e-4dc1-ba34-6660aefaa00c",
-                "label": "Dallas",
-                "yesAsk": 47.0,
-                "noAsk": 59.0,
-                "owner": "DAL",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/boston-vs-dallas-3rd-quarter-spread-nov-30-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -2361,39 +2527,23 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/boston-vs-dallas-4th-quarter-winner-nov-30-2026/",
             "choices": [
               {
-                "id": "47affe95-4490-40fa-9a17-91ec698107a4",
-                "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": 97.0,
-                "owner": "tie",
-                "displayPrice": null
-              },
-              {
-                "id": "f62d4014-66f2-46cc-a4ec-dd41d59ab9ff",
-                "label": "Dallas",
-                "yesAsk": 49.0,
-                "noAsk": 64.0,
-                "owner": "DAL",
-                "displayPrice": null
-              },
-              {
-                "id": "93ee557b-e56f-4423-9234-5383cb815588",
+                "id": "visible-ticket-BOS",
                 "label": "Boston",
-                "yesAsk": 54.0,
-                "noAsk": 55.0,
+                "yesAsk": 53.0,
+                "noAsk": null,
                 "owner": "BOS",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/boston-vs-dallas-4th-quarter-spread-nov-30-2026/",
             "choices": [],
-            "reason": "Ambiguous embedded event contract groups",
+            "reason": "No contract selections or explicit asks found in HTML/Next.js",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -2401,7 +2551,7 @@
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/boston-vs-dallas-4th-quarter-total-nov-30-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -2420,18 +2570,19 @@
                 "id": "display-SAS",
                 "owner": "SAS",
                 "label": "San Antonio",
-                "displayPrice": 79.0,
-                "yesAsk": 77.0,
-                "noAsk": 24.0,
-                "priceSource": "RH public event selection (indicative)"
+                "displayPrice": 76.0,
+                "yesAsk": 76.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               },
               {
                 "id": "display-MIL",
                 "owner": "MIL",
                 "label": "Milwaukee",
-                "displayPrice": 20.0,
-                "yesAsk": 22.0,
-                "noAsk": 80.0,
+                "displayPrice": 22.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -2439,8 +2590,8 @@
                 "owner": "tie",
                 "label": "Tie",
                 "displayPrice": 2.0,
-                "yesAsk": 3.0,
-                "noAsk": 98.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               }
             ],
@@ -2474,7 +2625,16 @@
                 "id": "display-spread-SAS-7p5",
                 "owner": "SAS",
                 "label": "San Antonio wins by over 7.5 points",
-                "displayPrice": 51.0,
+                "displayPrice": 52.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-spread-SAS-9p5",
+                "owner": "SAS",
+                "label": "San Antonio wins by over 9.5 points",
+                "displayPrice": 44.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -2484,15 +2644,6 @@
                 "owner": "SAS",
                 "label": "San Antonio wins by over 11.5 points",
                 "displayPrice": 32.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-spread-SAS-15p5",
-                "owner": "SAS",
-                "label": "San Antonio wins by over 15.5 points",
-                "displayPrice": 22.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -2516,19 +2667,19 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "display-total-over-113p5",
+                "id": "display-total-over-115p5",
                 "owner": "over",
-                "label": "Over 113.5 points",
-                "displayPrice": 54.0,
+                "label": "Over 115.5 points",
+                "displayPrice": 55.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "display-total-over-115p5",
+                "id": "display-total-over-113p5",
                 "owner": "over",
-                "label": "Over 115.5 points",
-                "displayPrice": 47.0,
+                "label": "Over 113.5 points",
+                "displayPrice": 54.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -2563,33 +2714,17 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/san-antonio-vs-milwaukee-2nd-half-winner-nov-30-2026/",
             "choices": [
               {
-                "id": "5b20ba86-c0ca-4cd9-b333-c0450390d8b5",
-                "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": null,
-                "owner": "tie",
-                "displayPrice": null
-              },
-              {
-                "id": "e7bb2cc5-c94e-4fd5-800b-80acd49cc048",
-                "label": "San Antonio",
-                "yesAsk": 76.0,
-                "noAsk": 40.0,
-                "owner": "SAS",
-                "displayPrice": null
-              },
-              {
-                "id": "8c178281-0c3f-4435-a3d1-a848a908249e",
+                "id": "visible-ticket-MIL",
                 "label": "Milwaukee",
                 "yesAsk": 30.0,
-                "noAsk": 82.0,
+                "noAsk": null,
                 "owner": "MIL",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
@@ -2619,23 +2754,31 @@
                 "label": "San Antonio",
                 "displayPrice": 72.0,
                 "yesAsk": 68.0,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)",
-                "askVerifiedFrom": "ticket"
+                "noAsk": 33.0,
+                "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "display-MIL",
                 "owner": "MIL",
                 "label": "Milwaukee",
-                "displayPrice": 28.0,
-                "yesAsk": null,
-                "noAsk": null,
+                "displayPrice": 29.0,
+                "yesAsk": 29.0,
+                "noAsk": 72.0,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 6.0,
+                "yesAsk": 6.0,
+                "noAsk": 96.0,
                 "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 2,
+            "expectedMinChoices": 3,
             "completeness": "unverified"
           },
           "spread": {
@@ -2752,12 +2895,14 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/san-antonio-vs-milwaukee-2nd-quarter-winner-nov-30-2026/",
             "choices": [
               {
-                "id": "visible-ticket-MIL",
-                "label": "Milwaukee",
-                "yesAsk": 35.0,
-                "noAsk": null,
+                "id": "display-MIL",
                 "owner": "MIL",
-                "displayPrice": null
+                "label": "Milwaukee",
+                "displayPrice": 35.0,
+                "yesAsk": 34.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
@@ -2814,19 +2959,19 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/san-antonio-vs-milwaukee-2nd-quarter-total-nov-30-2026/",
             "choices": [
               {
-                "id": "display-total-over-46p5",
+                "id": "display-total-over-52p5",
                 "owner": "over",
-                "label": "Over 46.5 points",
-                "displayPrice": 95.0,
+                "label": "Over 52.5 points",
+                "displayPrice": 69.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "display-total-over-48p5",
+                "id": "display-total-over-54p5",
                 "owner": "over",
-                "label": "Over 48.5 points",
-                "displayPrice": 88.0,
+                "label": "Over 54.5 points",
+                "displayPrice": 64.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -2841,19 +2986,19 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "display-total-over-62p5",
+                "id": "display-total-over-58p5",
                 "owner": "over",
-                "label": "Over 62.5 points",
-                "displayPrice": 23.0,
+                "label": "Over 58.5 points",
+                "displayPrice": 44.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "display-total-over-64p5",
+                "id": "display-total-over-62p5",
                 "owner": "over",
-                "label": "Over 64.5 points",
-                "displayPrice": 14.0,
+                "label": "Over 62.5 points",
+                "displayPrice": 23.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -2870,33 +3015,19 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/san-antonio-vs-milwaukee-3rd-quarter-winner-nov-30-2026/",
             "choices": [
               {
-                "id": "2ec9dbb3-f8b4-473f-a24d-62f4330e2e5d",
-                "label": "San Antonio",
-                "yesAsk": 67.0,
-                "noAsk": 38.0,
-                "owner": "SAS",
-                "displayPrice": null
-              },
-              {
-                "id": "e0c71511-8b4a-4737-8aa2-6e56e1c28e40",
-                "label": "Milwaukee",
-                "yesAsk": 34.0,
-                "noAsk": 72.0,
+                "id": "display-MIL",
                 "owner": "MIL",
-                "displayPrice": null
-              },
-              {
-                "id": "4f5b8b27-f928-49c2-b2d7-5825a9e8575f",
-                "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": 97.0,
-                "owner": "tie",
-                "displayPrice": null
+                "label": "Milwaukee",
+                "displayPrice": 34.0,
+                "yesAsk": 33.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
@@ -3024,15 +3155,15 @@
                 "id": "a3e08fbd-53d6-455b-9ef1-84fe91b6316e",
                 "label": "Milwaukee",
                 "yesAsk": 40.0,
-                "noAsk": 71.0,
+                "noAsk": 69.0,
                 "owner": "MIL",
                 "displayPrice": null
               },
               {
                 "id": "4906af59-4ef4-431a-86b0-9ad57220be7d",
                 "label": "San Antonio",
-                "yesAsk": 62.0,
-                "noAsk": 48.0,
+                "yesAsk": 61.0,
+                "noAsk": 47.0,
                 "owner": "SAS",
                 "displayPrice": null
               }
@@ -3082,10 +3213,10 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "display-spread-MIL-5p5",
-                "owner": "MIL",
-                "label": "Milwaukee wins by over 5.5 points",
-                "displayPrice": 14.0,
+                "id": "display-spread-SAS-10p5",
+                "owner": "SAS",
+                "label": "San Antonio wins by over 10.5 points",
+                "displayPrice": 18.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -3125,12 +3256,13 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/new-orleans-vs-sacramento-1st-half-winner-nov-30-2026/",
             "choices": [
               {
-                "id": "335d297b-051e-4784-8b71-f507e7cbbfec",
-                "label": "New Orleans",
-                "yesAsk": 54.0,
-                "noAsk": 49.0,
+                "id": "display-NOP",
                 "owner": "NOP",
-                "displayPrice": null
+                "label": "New Orleans",
+                "displayPrice": 54.0,
+                "yesAsk": 53.0,
+                "noAsk": 49.0,
+                "priceSource": "RH public event selection (indicative)"
               },
               {
                 "id": "6e201768-accc-4a04-a2d7-c716bd0b882c",
@@ -3144,7 +3276,7 @@
                 "id": "49ca0aad-3e90-44ab-8f96-1f69c4076c23",
                 "label": "Sacramento",
                 "yesAsk": 44.0,
-                "noAsk": 57.0,
+                "noAsk": 58.0,
                 "owner": "SAC",
                 "displayPrice": null
               }
@@ -3161,7 +3293,7 @@
                 "id": "display-spread-NOP-1p5",
                 "owner": "NOP",
                 "label": "New Orleans wins by over 1.5 points",
-                "displayPrice": 53.0,
+                "displayPrice": 49.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -3212,10 +3344,10 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/new-orleans-vs-sacramento-1st-half-total-nov-30-2026/",
             "choices": [
               {
-                "id": "display-total-over-107p5",
+                "id": "display-total-over-109p5",
                 "owner": "over",
-                "label": "Over 107.5 points",
-                "displayPrice": 80.0,
+                "label": "Over 109.5 points",
+                "displayPrice": 72.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -3224,7 +3356,7 @@
                 "id": "display-total-over-111p5",
                 "owner": "over",
                 "label": "Over 111.5 points",
-                "displayPrice": 70.0,
+                "displayPrice": 69.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -3272,7 +3404,7 @@
                 "owner": "SAC",
                 "label": "Sacramento",
                 "displayPrice": 15.0,
-                "yesAsk": 54.0,
+                "yesAsk": 53.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -3285,18 +3417,56 @@
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/new-orleans-vs-sacramento-2nd-half-spread-nov-30-2026/",
-            "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "choices": [
+              {
+                "id": "display-spread-SAC-4p5",
+                "owner": "SAC",
+                "label": "Sacramento wins by over 4.5 points",
+                "displayPrice": 22.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 14,
+            "expectedMinChoices": 15,
             "completeness": "partial"
           },
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/new-orleans-vs-sacramento-2nd-half-total-nov-30-2026/",
-            "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "choices": [
+              {
+                "id": "display-total-over-100p5",
+                "owner": "over",
+                "label": "Over 100.5 points",
+                "displayPrice": 87.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-118p5",
+                "owner": "over",
+                "label": "Over 118.5 points",
+                "displayPrice": 36.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-total-over-120p5",
+                "owner": "over",
+                "label": "Over 120.5 points",
+                "displayPrice": 31.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 14,
+            "expectedMinChoices": 17,
             "completeness": "partial"
           }
         },
@@ -3309,7 +3479,7 @@
                 "owner": "NOP",
                 "label": "New Orleans",
                 "displayPrice": 54.0,
-                "yesAsk": 52.0,
+                "yesAsk": 51.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -3392,7 +3562,7 @@
                 "id": "a048f8bd-8549-4b3f-9197-a1a094dac40b",
                 "label": "New Orleans",
                 "yesAsk": 54.0,
-                "noAsk": 53.0,
+                "noAsk": 54.0,
                 "owner": "NOP",
                 "displayPrice": null
               },
@@ -3407,7 +3577,7 @@
               {
                 "id": "9dab7c45-bef0-4936-98ac-6417e05a57b8",
                 "label": "Tie",
-                "yesAsk": 7.0,
+                "yesAsk": 8.0,
                 "noAsk": 97.0,
                 "owner": "tie",
                 "displayPrice": null
@@ -3421,7 +3591,7 @@
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/new-orleans-vs-sacramento-2nd-quarter-spread-nov-30-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -3429,7 +3599,7 @@
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/new-orleans-vs-sacramento-2nd-quarter-total-nov-30-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
