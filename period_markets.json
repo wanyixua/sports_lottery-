@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "capturedAt": "2026-12-03T12:03:08+00:00",
+  "capturedAt": "2026-12-03T14:11:08+00:00",
   "source": "RH public event pages; displayPrice is INDICATIVE, yesAsk/noAsk only when verified",
   "games": [
     {
@@ -16,25 +16,27 @@
                 "label": "Miami",
                 "displayPrice": 69.0,
                 "yesAsk": 69.0,
-                "noAsk": 34.0,
-                "priceSource": "RH public event selection (indicative)"
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               },
               {
                 "id": "display-WAS",
                 "owner": "WAS",
                 "label": "Washington",
                 "displayPrice": 29.0,
-                "yesAsk": 30.0,
-                "noAsk": 71.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "fa83e5ef-1b3e-4210-afd5-d984e0ddb894",
-                "label": "Tie",
-                "yesAsk": 5.0,
-                "noAsk": 99.0,
+                "id": "display-tie",
                 "owner": "tie",
-                "displayPrice": null
+                "label": "Tie",
+                "displayPrice": 2.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
@@ -55,19 +57,19 @@
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "display-spread-MIA-7p5",
+                "id": "display-spread-MIA-5p5",
                 "owner": "MIA",
-                "label": "Miami wins by over 7.5 points",
-                "displayPrice": 50.0,
+                "label": "Miami wins by over 5.5 points",
+                "displayPrice": 53.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "display-spread-MIA-5p5",
+                "id": "display-spread-MIA-7p5",
                 "owner": "MIA",
-                "label": "Miami wins by over 5.5 points",
-                "displayPrice": 48.0,
+                "label": "Miami wins by over 7.5 points",
+                "displayPrice": 50.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -129,47 +131,41 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-miami-2nd-half-winner-dec-03-2026/",
             "choices": [
               {
-                "id": "7aa67a5e-7e56-4443-a52c-904a77db283b",
-                "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": null,
-                "owner": "tie",
-                "displayPrice": null
-              },
-              {
-                "id": "551e6677-385e-4488-ba74-2ecbf494424b",
-                "label": "Washington",
-                "yesAsk": 35.0,
-                "noAsk": 75.0,
-                "owner": "WAS",
-                "displayPrice": null
-              },
-              {
-                "id": "b602306a-14fe-48e6-9eeb-3efc91da12dc",
+                "id": "visible-ticket-MIA",
                 "label": "Miami",
                 "yesAsk": 70.0,
-                "noAsk": 39.0,
+                "noAsk": null,
                 "owner": "MIA",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-miami-2nd-half-spread-dec-03-2026/",
-            "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "choices": [
+              {
+                "id": "display-spread-MIA-10p5",
+                "owner": "MIA",
+                "label": "Miami wins by over 10.5 points",
+                "displayPrice": 35.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 14,
+            "expectedMinChoices": 15,
             "completeness": "partial"
           },
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-miami-2nd-half-total-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 14,
             "expectedMinChoices": 14,
             "completeness": "partial"
@@ -183,18 +179,19 @@
                 "id": "display-MIA",
                 "owner": "MIA",
                 "label": "Miami",
-                "displayPrice": 62.0,
-                "yesAsk": 62.0,
-                "noAsk": 40.0,
-                "priceSource": "RH public event selection (indicative)"
+                "displayPrice": 61.0,
+                "yesAsk": 61.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               },
               {
                 "id": "display-WAS",
                 "owner": "WAS",
                 "label": "Washington",
                 "displayPrice": 35.0,
-                "yesAsk": 35.0,
-                "noAsk": 68.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
@@ -202,8 +199,8 @@
                 "owner": "tie",
                 "label": "Tie",
                 "displayPrice": 6.0,
-                "yesAsk": 5.0,
-                "noAsk": 98.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               }
             ],
@@ -228,7 +225,7 @@
                 "id": "display-spread-MIA-3p5",
                 "owner": "MIA",
                 "label": "Miami wins by over 3.5 points",
-                "displayPrice": 46.0,
+                "displayPrice": 47.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -290,39 +287,23 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-miami-2nd-quarter-winner-dec-03-2026/",
             "choices": [
               {
-                "id": "9942e853-7cd3-4250-bc68-4b2d9e62f815",
-                "label": "Washington",
-                "yesAsk": 38.0,
-                "noAsk": 68.0,
-                "owner": "WAS",
-                "displayPrice": null
-              },
-              {
-                "id": "fa1cd2d7-846a-4d11-b146-d73ab7eefebc",
+                "id": "visible-ticket-MIA",
                 "label": "Miami",
-                "yesAsk": 64.0,
-                "noAsk": 42.0,
+                "yesAsk": 63.0,
+                "noAsk": null,
                 "owner": "MIA",
-                "displayPrice": null
-              },
-              {
-                "id": "f04639cd-0c2c-45b4-a082-a91865d1e40e",
-                "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": 98.0,
-                "owner": "tie",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-miami-2nd-quarter-spread-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -330,7 +311,7 @@
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-miami-2nd-quarter-total-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -346,29 +327,14 @@
                 "label": "Washington",
                 "displayPrice": 37.0,
                 "yesAsk": 36.0,
-                "noAsk": 69.0,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "8048cbcb-35aa-45b0-85be-8e9d6c138402",
-                "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": 98.0,
-                "owner": "tie",
-                "displayPrice": null
-              },
-              {
-                "id": "2ac91201-9bc6-4657-bd4e-695fb1dc7cf5",
-                "label": "Miami",
-                "yesAsk": 63.0,
-                "noAsk": 44.0,
-                "owner": "MIA",
-                "displayPrice": null
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
@@ -392,7 +358,7 @@
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-miami-3rd-quarter-total-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -403,39 +369,23 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-miami-4th-quarter-winner-dec-03-2026/",
             "choices": [
               {
-                "id": "7a6daac2-849e-4a20-9718-36e90ec84890",
-                "label": "Washington",
-                "yesAsk": 42.0,
-                "noAsk": 64.0,
-                "owner": "WAS",
-                "displayPrice": null
-              },
-              {
-                "id": "f68030d0-776d-47d2-8377-e592c0b02a63",
+                "id": "visible-ticket-MIA",
                 "label": "Miami",
                 "yesAsk": 59.0,
-                "noAsk": 47.0,
+                "noAsk": null,
                 "owner": "MIA",
-                "displayPrice": null
-              },
-              {
-                "id": "53723c96-7a74-466d-a695-3ba8f1680b45",
-                "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": 98.0,
-                "owner": "tie",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-miami-4th-quarter-spread-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -443,7 +393,7 @@
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/washington-vs-miami-4th-quarter-total-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -462,27 +412,29 @@
                 "id": "display-CLE",
                 "owner": "CLE",
                 "label": "Cleveland",
-                "displayPrice": 53.0,
+                "displayPrice": 54.0,
                 "yesAsk": 53.0,
-                "noAsk": 49.0,
-                "priceSource": "RH public event selection (indicative)"
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               },
               {
                 "id": "display-CHI",
                 "owner": "CHI",
                 "label": "Chicago",
-                "displayPrice": 46.0,
-                "yesAsk": 45.0,
-                "noAsk": 57.0,
+                "displayPrice": 43.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "693e60a5-320c-4c0f-803e-d31b5cd43175",
-                "label": "Tie",
-                "yesAsk": 5.0,
-                "noAsk": 98.0,
+                "id": "display-tie",
                 "owner": "tie",
-                "displayPrice": null
+                "label": "Tie",
+                "displayPrice": 5.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
@@ -595,38 +547,31 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/cleveland-vs-chicago-2nd-half-winner-dec-03-2026/",
             "choices": [
               {
-                "id": "515deb89-f8e4-4c33-81e9-e45c6c451d7f",
-                "label": "Cleveland",
-                "yesAsk": 59.0,
-                "noAsk": 51.0,
-                "owner": "CLE",
-                "displayPrice": null
-              },
-              {
-                "id": "785527d2-4f60-44c8-93f4-a2a4bda66727",
+                "id": "visible-ticket-CHI",
                 "label": "Chicago",
                 "yesAsk": 49.0,
-                "noAsk": 62.0,
-                "owner": "CHI",
-                "displayPrice": null
-              },
-              {
-                "id": "1b02ea8e-e916-4878-b654-f428a6a35792",
-                "label": "Tie",
-                "yesAsk": 8.0,
                 "noAsk": null,
-                "owner": "tie",
+                "owner": "CHI",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/cleveland-vs-chicago-2nd-half-spread-dec-03-2026/",
             "choices": [
+              {
+                "id": "display-spread-CLE-3p5",
+                "owner": "CLE",
+                "label": "Cleveland wins by over 3.5 points",
+                "displayPrice": 48.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
               {
                 "id": "display-spread-CHI-1p5",
                 "owner": "CHI",
@@ -639,13 +584,13 @@
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 15,
+            "expectedMinChoices": 16,
             "completeness": "partial"
           },
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/cleveland-vs-chicago-2nd-half-total-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 14,
             "expectedMinChoices": 14,
             "completeness": "partial"
@@ -659,32 +604,25 @@
                 "id": "display-CHI",
                 "owner": "CHI",
                 "label": "Chicago",
-                "displayPrice": 43.0,
-                "yesAsk": 42.0,
-                "noAsk": 60.0,
-                "priceSource": "RH public event selection (indicative)"
+                "displayPrice": 42.0,
+                "yesAsk": 43.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               },
               {
                 "id": "display-tie",
                 "owner": "tie",
                 "label": "Tie",
                 "displayPrice": 7.0,
-                "yesAsk": 7.0,
-                "noAsk": 98.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "48175b2a-ca47-42ac-9022-604e93fe4858",
-                "label": "Cleveland",
-                "yesAsk": 53.0,
-                "noAsk": 50.0,
-                "owner": "CLE",
-                "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 2,
             "completeness": "unverified"
           },
           "spread": {
@@ -738,33 +676,17 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/cleveland-vs-chicago-2nd-quarter-winner-dec-03-2026/",
             "choices": [
               {
-                "id": "a1415eaf-04ac-4834-b733-0486fd1aeb65",
-                "label": "Cleveland",
-                "yesAsk": 50.0,
-                "noAsk": 53.0,
-                "owner": "CLE",
-                "displayPrice": null
-              },
-              {
-                "id": "dc75b648-7e83-4710-92e0-0b8ea2531ee1",
+                "id": "visible-ticket-CHI",
                 "label": "Chicago",
                 "yesAsk": 49.0,
-                "noAsk": 57.0,
+                "noAsk": null,
                 "owner": "CHI",
-                "displayPrice": null
-              },
-              {
-                "id": "27692c6d-6f63-4fab-bddb-53d0243a96e2",
-                "label": "Tie",
-                "yesAsk": 7.0,
-                "noAsk": 98.0,
-                "owner": "tie",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
@@ -788,7 +710,7 @@
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/cleveland-vs-chicago-2nd-quarter-total-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -803,49 +725,42 @@
                 "owner": "CLE",
                 "label": "Cleveland",
                 "displayPrice": 47.0,
-                "yesAsk": 49.0,
-                "noAsk": 54.0,
-                "priceSource": "RH public event selection (indicative)"
+                "yesAsk": 47.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               },
               {
                 "id": "display-tie",
                 "owner": "tie",
                 "label": "Tie",
                 "displayPrice": 5.0,
-                "yesAsk": 6.0,
-                "noAsk": 98.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "830d7d24-5520-46ed-850a-96211b834c46",
-                "label": "Chicago",
-                "yesAsk": 50.0,
-                "noAsk": 57.0,
-                "owner": "CHI",
-                "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 2,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/cleveland-vs-chicago-3rd-quarter-spread-dec-03-2026/",
             "choices": [
               {
-                "id": "display-spread-CHI-2p5",
-                "owner": "CHI",
-                "label": "Chicago wins by over 2.5 points",
-                "displayPrice": 40.0,
+                "id": "display-spread-CLE-1p5",
+                "owner": "CLE",
+                "label": "Cleveland wins by over 1.5 points",
+                "displayPrice": 42.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "display-spread-CLE-1p5",
-                "owner": "CLE",
-                "label": "Cleveland wins by over 1.5 points",
+                "id": "display-spread-CHI-2p5",
+                "owner": "CHI",
+                "label": "Chicago wins by over 2.5 points",
                 "displayPrice": 40.0,
                 "yesAsk": null,
                 "noAsk": null,
@@ -869,7 +784,7 @@
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/cleveland-vs-chicago-3rd-quarter-total-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -885,35 +800,20 @@
                 "label": "Chicago",
                 "displayPrice": 45.0,
                 "yesAsk": 44.0,
-                "noAsk": 60.0,
-                "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "b23bc772-2ba4-40d8-94cd-1ab78276a877",
-                "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": 98.0,
-                "owner": "tie",
-                "displayPrice": null
-              },
-              {
-                "id": "77b6a997-d957-402c-b205-aa4417a4aef5",
-                "label": "Cleveland",
-                "yesAsk": 53.0,
-                "noAsk": 52.0,
-                "owner": "CLE",
-                "displayPrice": null
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/cleveland-vs-chicago-4th-quarter-spread-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -921,7 +821,7 @@
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/cleveland-vs-chicago-4th-quarter-total-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -941,26 +841,28 @@
                 "owner": "POR",
                 "label": "Portland",
                 "displayPrice": 71.0,
-                "yesAsk": 71.0,
-                "noAsk": 31.0,
-                "priceSource": "RH public event selection (indicative)"
+                "yesAsk": 70.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               },
               {
                 "id": "display-UTA",
                 "owner": "UTA",
                 "label": "Utah",
-                "displayPrice": 27.0,
-                "yesAsk": 29.0,
-                "noAsk": 72.0,
+                "displayPrice": 29.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
               },
               {
-                "id": "d1757397-650c-43ed-a526-973b76ce7f7c",
-                "label": "Tie",
-                "yesAsk": 5.0,
-                "noAsk": 99.0,
+                "id": "display-tie",
                 "owner": "tie",
-                "displayPrice": null
+                "label": "Tie",
+                "displayPrice": 3.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
@@ -971,6 +873,15 @@
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/utah-vs-portland-1st-half-spread-dec-03-2026/",
             "choices": [
+              {
+                "id": "display-spread-POR-4p5",
+                "owner": "POR",
+                "label": "Portland wins by over 4.5 points",
+                "displayPrice": 57.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
               {
                 "id": "display-spread-POR-6p5",
                 "owner": "POR",
@@ -983,12 +894,21 @@
             ],
             "reason": null,
             "hiddenCount": 14,
-            "expectedMinChoices": 15,
+            "expectedMinChoices": 16,
             "completeness": "partial"
           },
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/utah-vs-portland-1st-half-total-dec-03-2026/",
             "choices": [
+              {
+                "id": "display-total-over-104p5",
+                "owner": "over",
+                "label": "Over 104.5 points",
+                "displayPrice": 66.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
               {
                 "id": "display-total-over-106p5",
                 "owner": "over",
@@ -1002,7 +922,7 @@
                 "id": "display-total-over-108p5",
                 "owner": "over",
                 "label": "Over 108.5 points",
-                "displayPrice": 54.0,
+                "displayPrice": 53.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -1024,15 +944,6 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "display-total-over-114p5",
-                "owner": "over",
-                "label": "Over 114.5 points",
-                "displayPrice": 36.0,
-                "yesAsk": null,
-                "noAsk": null,
-                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
@@ -1046,39 +957,23 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/utah-vs-portland-2nd-half-winner-dec-03-2026/",
             "choices": [
               {
-                "id": "efdf9dda-c659-4abb-8905-59699631262b",
-                "label": "Utah",
-                "yesAsk": 37.0,
-                "noAsk": 72.0,
-                "owner": "UTA",
-                "displayPrice": null
-              },
-              {
-                "id": "0010810d-2d27-47cf-9ae7-8d2cee2b4eff",
-                "label": "Tie",
-                "yesAsk": 9.0,
-                "noAsk": null,
-                "owner": "tie",
-                "displayPrice": null
-              },
-              {
-                "id": "8305aac6-6bac-4f93-869c-66d8177f2f07",
+                "id": "visible-ticket-POR",
                 "label": "Portland",
-                "yesAsk": 69.0,
-                "noAsk": 40.0,
+                "yesAsk": 68.0,
+                "noAsk": null,
                 "owner": "POR",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/utah-vs-portland-2nd-half-spread-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 14,
             "expectedMinChoices": 14,
             "completeness": "partial"
@@ -1111,31 +1006,24 @@
                 "owner": "UTA",
                 "label": "Utah",
                 "displayPrice": 36.0,
-                "yesAsk": 36.0,
-                "noAsk": 68.0,
-                "priceSource": "RH public event selection (indicative)"
+                "yesAsk": 33.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               },
               {
                 "id": "display-tie",
                 "owner": "tie",
                 "label": "Tie",
                 "displayPrice": 7.0,
-                "yesAsk": 7.0,
-                "noAsk": 98.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "87e19e74-9039-4b6e-9120-756ea07f3c03",
-                "label": "Portland",
-                "yesAsk": 64.0,
-                "noAsk": 40.0,
-                "owner": "POR",
-                "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 2,
             "completeness": "unverified"
           },
           "spread": {
@@ -1189,39 +1077,23 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/utah-vs-portland-2nd-quarter-winner-dec-03-2026/",
             "choices": [
               {
-                "id": "b6b0c1af-3348-4081-9e6e-69fdabe20052",
-                "label": "Utah",
-                "yesAsk": 37.0,
-                "noAsk": 69.0,
-                "owner": "UTA",
-                "displayPrice": null
-              },
-              {
-                "id": "28dc3570-3fca-46b1-9985-477c8352d56b",
+                "id": "visible-ticket-POR",
                 "label": "Portland",
                 "yesAsk": 64.0,
-                "noAsk": 43.0,
+                "noAsk": null,
                 "owner": "POR",
-                "displayPrice": null
-              },
-              {
-                "id": "dc55b5f2-a0a5-453d-ba33-3a02ef78df61",
-                "label": "Tie",
-                "yesAsk": 8.0,
-                "noAsk": 98.0,
-                "owner": "tie",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/utah-vs-portland-2nd-quarter-spread-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -1254,37 +1126,30 @@
                 "owner": "UTA",
                 "label": "Utah",
                 "displayPrice": 37.0,
-                "yesAsk": 37.0,
-                "noAsk": 69.0,
-                "priceSource": "RH public event selection (indicative)"
+                "yesAsk": 36.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               },
               {
                 "id": "display-tie",
                 "owner": "tie",
                 "label": "Tie",
                 "displayPrice": 8.0,
-                "yesAsk": 5.0,
-                "noAsk": 98.0,
+                "yesAsk": null,
+                "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
-              },
-              {
-                "id": "a3ab2142-0452-45d4-b7fa-fc55bfec477d",
-                "label": "Portland",
-                "yesAsk": 64.0,
-                "noAsk": 42.0,
-                "owner": "POR",
-                "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 2,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/utah-vs-portland-3rd-quarter-spread-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -1292,6 +1157,15 @@
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/utah-vs-portland-3rd-quarter-total-dec-03-2026/",
             "choices": [
+              {
+                "id": "display-total-over-55p5",
+                "owner": "over",
+                "label": "Over 55.5 points",
+                "displayPrice": 60.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
               {
                 "id": "display-total-over-59p5",
                 "owner": "over",
@@ -1304,7 +1178,7 @@
             ],
             "reason": null,
             "hiddenCount": 8,
-            "expectedMinChoices": 9,
+            "expectedMinChoices": 10,
             "completeness": "partial"
           }
         },
@@ -1313,39 +1187,23 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/utah-vs-portland-4th-quarter-winner-dec-03-2026/",
             "choices": [
               {
-                "id": "59ae4ff2-1209-49fd-95d1-aeb4c2a968c0",
-                "label": "Utah",
-                "yesAsk": 45.0,
-                "noAsk": 62.0,
-                "owner": "UTA",
-                "displayPrice": null
-              },
-              {
-                "id": "3415030d-45fc-4012-9f8c-22efcf5b041f",
+                "id": "visible-ticket-POR",
                 "label": "Portland",
                 "yesAsk": 57.0,
-                "noAsk": 47.0,
+                "noAsk": null,
                 "owner": "POR",
-                "displayPrice": null
-              },
-              {
-                "id": "8178c2ab-e299-4d55-a7f5-571ee4c25223",
-                "label": "Tie",
-                "yesAsk": 9.0,
-                "noAsk": 98.0,
-                "owner": "tie",
                 "displayPrice": null
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 3,
+            "expectedMinChoices": 1,
             "completeness": "unverified"
           },
           "spread": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/utah-vs-portland-4th-quarter-spread-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
@@ -1353,7 +1211,7 @@
           "total": {
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/utah-vs-portland-4th-quarter-total-dec-03-2026/",
             "choices": [],
-            "reason": "No contract selections or explicit asks found in HTML/Next.js",
+            "reason": "Ambiguous embedded event contract groups",
             "hiddenCount": 8,
             "expectedMinChoices": 8,
             "completeness": "partial"
