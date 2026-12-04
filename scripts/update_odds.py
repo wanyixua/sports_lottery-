@@ -161,7 +161,7 @@ def save_if_changed(path, payload, unchanged_fields):
     if path.exists():
         try: previous = json.loads(path.read_text(encoding='utf-8'))
         except (json.JSONDecodeError, OSError): pass
-    if previous and all(previous.get(k) == payload.get(k) for k in unchanged_fields):
+    if previous and all(previous.get(k) == payload.get(k) for k in (*unchanged_fields, 'capturedAt')):
         print(f'No changes: {path.name}')
         return False
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
