@@ -7983,8 +7983,8 @@
       "usDate": "2026-12-03",
       "bet": "MIA",
       "stake": 20,
-      "payout": null,
-      "status": "pending",
+      "payout": 24.0,
+      "status": "win",
       "profitIfWin": 4,
       "legs": [
         {
@@ -7994,7 +7994,11 @@
         }
       ],
       "beijingDate": "2026-12-04",
-      "note": "RH_FILLED_20261203_1614_MIA | RH Filled 24/24; avg $0.80; WAS vs MIA; 20本4利; 王老板微信指令与RH成交核对一致; 待结算"
+      "note": "RH_FILLED_20261203_1614_MIA | RH Filled 24/24; avg $0.80; WAS vs MIA; 20本4利; 王老板微信指令与RH成交核对一致; 待结算",
+      "legResults": [
+        "win"
+      ],
+      "resultSource": "ESPN scoreboard (final scores by each leg gameDate); verify special RH settlement rules"
     },
     {
       "id": 306,
@@ -8002,8 +8006,8 @@
       "usDate": "2026-12-03",
       "bet": "CHI +5.5",
       "stake": 20,
-      "payout": null,
-      "status": "pending",
+      "payout": 0,
+      "status": "loss",
       "profitIfWin": 16,
       "legs": [
         {
@@ -8014,7 +8018,11 @@
         }
       ],
       "beijingDate": "2026-12-04",
-      "note": "RH_FILLED_20261203_1615_CHI | RH Filled 36/36; avg $0.54; CLE vs CHI; No CLE by 5.5 = CHI +5.5; 20本16利; 王老板微信指令与RH成交核对一致; 待结算"
+      "note": "RH_FILLED_20261203_1615_CHI | RH Filled 36/36; avg $0.54; CLE vs CHI; No CLE by 5.5 = CHI +5.5; 20本16利; 王老板微信指令与RH成交核对一致; 待结算",
+      "legResults": [
+        "loss"
+      ],
+      "resultSource": "ESPN scoreboard (final scores by each leg gameDate); verify special RH settlement rules"
     },
     {
       "id": 307,
@@ -8022,8 +8030,8 @@
       "usDate": "2026-12-03",
       "bet": "UTA +8.5",
       "stake": 20,
-      "payout": null,
-      "status": "pending",
+      "payout": 0,
+      "status": "loss",
       "profitIfWin": 23,
       "legs": [
         {
@@ -8034,7 +8042,11 @@
         }
       ],
       "beijingDate": "2026-12-04",
-      "note": "RH_FILLED_20261203_1615_UTA | RH Filled 43/43; avg $0.44; UTA vs POR; No POR by 8.5 = UTA +8.5; 20本23利; 王老板微信指令与RH成交核对一致; 待结算"
+      "note": "RH_FILLED_20261203_1615_UTA | RH Filled 43/43; avg $0.44; UTA vs POR; No POR by 8.5 = UTA +8.5; 20本23利; 王老板微信指令与RH成交核对一致; 待结算",
+      "legResults": [
+        "loss"
+      ],
+      "resultSource": "ESPN scoreboard (final scores by each leg gameDate); verify special RH settlement rules"
     },
     {
       "id": 308,
@@ -8042,8 +8054,8 @@
       "usDate": "2026-12-03",
       "bet": "MIA + CHI +5.5 + UTA +8.5",
       "stake": 20,
-      "payout": null,
-      "status": "pending",
+      "payout": 0,
+      "status": "loss",
       "profitIfWin": 82,
       "legs": [
         {
@@ -8065,7 +8077,13 @@
         }
       ],
       "beijingDate": "2026-12-04",
-      "note": "RH_FILLED_20261203_1616_3LEG | RH Filled 102/102; limit $0.182; WAS vs MIA / CLE vs CHI / UTA vs POR; 20本82利; 王老板微信指令与RH成交核对一致; 待结算"
+      "note": "RH_FILLED_20261203_1616_3LEG | RH Filled 102/102; limit $0.182; WAS vs MIA / CLE vs CHI / UTA vs POR; 20本82利; 王老板微信指令与RH成交核对一致; 待结算",
+      "legResults": [
+        "win",
+        "loss",
+        "loss"
+      ],
+      "resultSource": "ESPN scoreboard (final scores by each leg gameDate); verify special RH settlement rules"
     },
     {
       "id": 309,
@@ -8073,8 +8091,8 @@
       "usDate": "2026-12-03",
       "bet": "MIA + POR",
       "stake": 30,
-      "payout": null,
-      "status": "pending",
+      "payout": 46.0,
+      "status": "win",
       "profitIfWin": 16,
       "legs": [
         {
@@ -8089,7 +8107,12 @@
         }
       ],
       "beijingDate": "2026-12-04",
-      "note": "RH_FILLED_20261203_1507_2LEG | RH Filled 46/46; avg $0.629; WAS vs MIA / UTA vs POR; 30本16利; 未见王老板微信指令，暂归小王本人; 待结算"
+      "note": "RH_FILLED_20261203_1507_2LEG | RH Filled 46/46; avg $0.629; WAS vs MIA / UTA vs POR; 30本16利; 未见王老板微信指令，暂归小王本人; 待结算",
+      "legResults": [
+        "win",
+        "win"
+      ],
+      "resultSource": "ESPN scoreboard (final scores by each leg gameDate); verify special RH settlement rules"
     }
   ]
 }
