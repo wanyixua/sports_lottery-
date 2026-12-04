@@ -7690,7 +7690,7 @@
       "usDate": "2026-12-02",
       "bet": "DET",
       "stake": 20,
-      "payout": 32.0,
+      "payout": 32,
       "status": "win",
       "profitIfWin": 12,
       "legs": [
@@ -7756,7 +7756,7 @@
       "usDate": "2026-12-02",
       "bet": "LAL + MIN + PHX",
       "stake": 10,
-      "payout": 26.0,
+      "payout": 26,
       "status": "win",
       "profitIfWin": 16,
       "legs": [
@@ -7814,7 +7814,7 @@
       "usDate": "2026-12-02",
       "bet": "LAL",
       "stake": 20,
-      "payout": 25.0,
+      "payout": 25,
       "status": "win",
       "profitIfWin": 5,
       "legs": [
@@ -7837,7 +7837,7 @@
       "usDate": "2026-12-02",
       "bet": "PHX",
       "stake": 20,
-      "payout": 25.0,
+      "payout": 25,
       "status": "win",
       "profitIfWin": 5,
       "legs": [
@@ -7860,7 +7860,7 @@
       "usDate": "2026-12-02",
       "bet": "MIN",
       "stake": 20,
-      "payout": 31.0,
+      "payout": 31,
       "status": "win",
       "profitIfWin": 11,
       "legs": [
@@ -7976,6 +7976,120 @@
         null
       ],
       "resultSource": "ESPN scoreboard (final scores by each leg gameDate); verify special RH settlement rules"
+    },
+    {
+      "id": 305,
+      "owner": "王老板",
+      "usDate": "2026-12-03",
+      "bet": "MIA",
+      "stake": 20,
+      "payout": null,
+      "status": "pending",
+      "profitIfWin": 4,
+      "legs": [
+        {
+          "team": "MIA",
+          "market": "moneyline",
+          "gameDate": "2026-12-03"
+        }
+      ],
+      "beijingDate": "2026-12-04",
+      "note": "RH_FILLED_20261203_1614_MIA | RH Filled 24/24; avg $0.80; WAS vs MIA; 20本4利; 王老板微信指令与RH成交核对一致; 待结算"
+    },
+    {
+      "id": 306,
+      "owner": "王老板",
+      "usDate": "2026-12-03",
+      "bet": "CHI +5.5",
+      "stake": 20,
+      "payout": null,
+      "status": "pending",
+      "profitIfWin": 16,
+      "legs": [
+        {
+          "team": "CHI",
+          "market": "spread",
+          "line": 5.5,
+          "gameDate": "2026-12-03"
+        }
+      ],
+      "beijingDate": "2026-12-04",
+      "note": "RH_FILLED_20261203_1615_CHI | RH Filled 36/36; avg $0.54; CLE vs CHI; No CLE by 5.5 = CHI +5.5; 20本16利; 王老板微信指令与RH成交核对一致; 待结算"
+    },
+    {
+      "id": 307,
+      "owner": "王老板",
+      "usDate": "2026-12-03",
+      "bet": "UTA +8.5",
+      "stake": 20,
+      "payout": null,
+      "status": "pending",
+      "profitIfWin": 23,
+      "legs": [
+        {
+          "team": "UTA",
+          "market": "spread",
+          "line": 8.5,
+          "gameDate": "2026-12-03"
+        }
+      ],
+      "beijingDate": "2026-12-04",
+      "note": "RH_FILLED_20261203_1615_UTA | RH Filled 43/43; avg $0.44; UTA vs POR; No POR by 8.5 = UTA +8.5; 20本23利; 王老板微信指令与RH成交核对一致; 待结算"
+    },
+    {
+      "id": 308,
+      "owner": "王老板",
+      "usDate": "2026-12-03",
+      "bet": "MIA + CHI +5.5 + UTA +8.5",
+      "stake": 20,
+      "payout": null,
+      "status": "pending",
+      "profitIfWin": 82,
+      "legs": [
+        {
+          "team": "MIA",
+          "market": "moneyline",
+          "gameDate": "2026-12-03"
+        },
+        {
+          "team": "CHI",
+          "market": "spread",
+          "line": 5.5,
+          "gameDate": "2026-12-03"
+        },
+        {
+          "team": "UTA",
+          "market": "spread",
+          "line": 8.5,
+          "gameDate": "2026-12-03"
+        }
+      ],
+      "beijingDate": "2026-12-04",
+      "note": "RH_FILLED_20261203_1616_3LEG | RH Filled 102/102; limit $0.182; WAS vs MIA / CLE vs CHI / UTA vs POR; 20本82利; 王老板微信指令与RH成交核对一致; 待结算"
+    },
+    {
+      "id": 309,
+      "owner": "小王",
+      "usDate": "2026-12-03",
+      "bet": "MIA + POR",
+      "stake": 30,
+      "payout": null,
+      "status": "pending",
+      "profitIfWin": 16,
+      "legs": [
+        {
+          "team": "MIA",
+          "market": "moneyline",
+          "gameDate": "2026-12-03"
+        },
+        {
+          "team": "POR",
+          "market": "moneyline",
+          "gameDate": "2026-12-03"
+        }
+      ],
+      "beijingDate": "2026-12-04",
+      "note": "RH_FILLED_20261203_1507_2LEG | RH Filled 46/46; avg $0.629; WAS vs MIA / UTA vs POR; 30本16利; 未见王老板微信指令，暂归小王本人; 待结算"
     }
   ]
 }
