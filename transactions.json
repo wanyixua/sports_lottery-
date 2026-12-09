@@ -8139,7 +8139,7 @@
       "usDate": "2026-12-04",
       "bet": "SAS -5.5",
       "stake": 30,
-      "payout": 45.0,
+      "payout": 45,
       "status": "win",
       "profitIfWin": 15,
       "legs": [
@@ -8396,6 +8396,92 @@
         "win"
       ],
       "resultSource": "ESPN scoreboard (final scores by each leg gameDate; event identity checked when available); verify special RH settlement rules"
+    },
+    {
+      "id": 318,
+      "owner": "王老板",
+      "usDate": "2026-12-08",
+      "bet": "BOS + SAS -6.5",
+      "stake": 20,
+      "payout": null,
+      "status": "pending",
+      "profitIfWin": 26,
+      "legs": [
+        {
+          "team": "BOS",
+          "market": "moneyline",
+          "gameDate": "2026-12-08",
+          "opponent": "ATL"
+        },
+        {
+          "team": "SAS",
+          "market": "spread",
+          "line": -6.5,
+          "gameDate": "2026-12-08",
+          "opponent": "MEM"
+        }
+      ],
+      "beijingDate": "2026-12-09",
+      "note": "RH_FILLED_20261208_1617_2LEG | RH Filled 46/46; avg $0.4175; BOS vs ATL / SAS vs MEM; 微信20本26利，核对一致；待结算"
+    },
+    {
+      "id": 319,
+      "owner": "王老板",
+      "usDate": "2026-12-08",
+      "bet": "SAS -3.5",
+      "stake": 50,
+      "payout": null,
+      "status": "pending",
+      "profitIfWin": 19,
+      "legs": [
+        {
+          "team": "SAS",
+          "market": "spread",
+          "line": -3.5,
+          "gameDate": "2026-12-08",
+          "opponent": "MEM"
+        }
+      ],
+      "beijingDate": "2026-12-09",
+      "note": "RH_FILLED_20261208_1828_SAS | RH Filled 69/69; avg $0.71; SAS vs MEM; 微信50本19利，核对一致；待结算"
+    },
+    {
+      "id": 320,
+      "owner": "小王",
+      "usDate": "2026-12-08",
+      "bet": "MIA + MIN + LAL + HOU",
+      "stake": 30,
+      "payout": null,
+      "status": "pending",
+      "profitIfWin": 66,
+      "legs": [
+        {
+          "team": "MIA",
+          "market": "moneyline",
+          "gameDate": "2026-12-08",
+          "opponent": "CLE"
+        },
+        {
+          "team": "MIN",
+          "market": "moneyline",
+          "gameDate": "2026-12-08",
+          "opponent": "SAC"
+        },
+        {
+          "team": "LAL",
+          "market": "moneyline",
+          "gameDate": "2026-12-08",
+          "opponent": "UTA"
+        },
+        {
+          "team": "HOU",
+          "market": "moneyline",
+          "gameDate": "2026-12-08",
+          "opponent": "LAC"
+        }
+      ],
+      "beijingDate": "2026-12-09",
+      "note": "RH_FILLED_20261208_4LEG | RH Filled 96/96; limit $0.297; CLE vs MIA / MIN vs SAC / UTA vs LAL / HOU vs LAC; 30本66利；未见微信指令，暂归小王；串关比赛日期暂按下单日，待核实；待结算"
     }
   ]
 }
