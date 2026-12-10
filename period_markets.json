@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "capturedAt": "2026-12-09T13:45:42+00:00",
+  "capturedAt": "2026-12-10T04:39:49+00:00",
   "source": "RH public event pages; displayPrice is INDICATIVE, yesAsk/noAsk only when verified",
   "games": [
     {
@@ -11,12 +11,14 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/chicago-vs-orlando-1st-half-winner-dec-10-2026/",
             "choices": [
               {
-                "id": "visible-ticket-CHI",
-                "label": "Chicago",
-                "yesAsk": 31.0,
+                "id": "display-ORL",
+                "owner": "ORL",
+                "label": "Orlando",
+                "displayPrice": 64.0,
+                "yesAsk": 65.0,
                 "noAsk": null,
-                "owner": "CHI",
-                "displayPrice": null
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
@@ -69,19 +71,37 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/chicago-vs-orlando-1st-quarter-winner-dec-10-2026/",
             "choices": [
               {
+                "id": "display-ORL",
+                "owner": "ORL",
+                "label": "Orlando",
+                "displayPrice": 65.0,
+                "yesAsk": 62.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
+              },
+              {
                 "id": "display-CHI",
                 "owner": "CHI",
                 "label": "Chicago",
                 "displayPrice": 36.0,
-                "yesAsk": 38.0,
+                "yesAsk": null,
                 "noAsk": null,
-                "priceSource": "RH public event selection (indicative)",
-                "askVerifiedFrom": "ticket"
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 3.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 1,
+            "expectedMinChoices": 3,
             "completeness": "unverified"
           },
           "spread": {
@@ -104,7 +124,7 @@
                 "owner": "CHI",
                 "label": "Chicago",
                 "displayPrice": 41.0,
-                "yesAsk": 40.0,
+                "yesAsk": 37.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -133,7 +153,7 @@
               {
                 "id": "visible-ticket-CHI",
                 "label": "Chicago",
-                "yesAsk": 39.0,
+                "yesAsk": 38.0,
                 "noAsk": null,
                 "owner": "CHI",
                 "displayPrice": null
@@ -162,10 +182,246 @@
               {
                 "id": "visible-ticket-CHI",
                 "label": "Chicago",
-                "yesAsk": 46.0,
+                "yesAsk": 45.0,
                 "noAsk": null,
                 "owner": "CHI",
                 "displayPrice": null
+              }
+            ],
+            "reason": null,
+            "hiddenCount": 0,
+            "expectedMinChoices": 1,
+            "completeness": "unverified"
+          },
+          "spread": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          },
+          "total": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          }
+        }
+      }
+    },
+    {
+      "id": "2026-12-10-DET-PHI",
+      "markets": {
+        "h1": {
+          "winner": {
+            "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/detroit-vs-philadelphia-1st-half-winner-dec-10-2026/",
+            "choices": [
+              {
+                "id": "display-PHI",
+                "owner": "PHI",
+                "label": "Philadelphia",
+                "displayPrice": 54.0,
+                "yesAsk": 59.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
+              },
+              {
+                "id": "display-DET",
+                "owner": "DET",
+                "label": "Detroit",
+                "displayPrice": 36.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 7.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
+            "hiddenCount": 0,
+            "expectedMinChoices": 3,
+            "completeness": "unverified"
+          },
+          "spread": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          },
+          "total": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          }
+        },
+        "h2": {
+          "winner": {
+            "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/detroit-vs-philadelphia-2nd-half-winner-dec-10-2026/",
+            "choices": [
+              {
+                "id": "display-PHI",
+                "owner": "PHI",
+                "label": "Philadelphia",
+                "displayPrice": 58.0,
+                "yesAsk": 55.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
+              },
+              {
+                "id": "display-DET",
+                "owner": "DET",
+                "label": "Detroit",
+                "displayPrice": 55.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
+            "hiddenCount": 0,
+            "expectedMinChoices": 2,
+            "completeness": "unverified"
+          },
+          "spread": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          },
+          "total": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          }
+        },
+        "q1": {
+          "winner": {
+            "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/detroit-vs-philadelphia-1st-quarter-winner-dec-10-2026/",
+            "choices": [
+              {
+                "id": "display-PHI",
+                "owner": "PHI",
+                "label": "Philadelphia",
+                "displayPrice": 50.0,
+                "yesAsk": 55.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
+              },
+              {
+                "id": "display-DET",
+                "owner": "DET",
+                "label": "Detroit",
+                "displayPrice": 34.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 7.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              }
+            ],
+            "reason": null,
+            "hiddenCount": 0,
+            "expectedMinChoices": 3,
+            "completeness": "unverified"
+          },
+          "spread": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          },
+          "total": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          }
+        },
+        "q2": {
+          "winner": {
+            "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/detroit-vs-philadelphia-2nd-quarter-winner-dec-10-2026/",
+            "choices": [
+              {
+                "id": "display-PHI",
+                "owner": "PHI",
+                "label": "Philadelphia",
+                "displayPrice": 58.0,
+                "yesAsk": 53.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
+              }
+            ],
+            "reason": null,
+            "hiddenCount": 0,
+            "expectedMinChoices": 1,
+            "completeness": "unverified"
+          },
+          "spread": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          },
+          "total": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          }
+        },
+        "q3": {
+          "winner": {
+            "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/detroit-vs-philadelphia-3rd-quarter-winner-dec-10-2026/",
+            "choices": [
+              {
+                "id": "display-PHI",
+                "owner": "PHI",
+                "label": "Philadelphia",
+                "displayPrice": 57.0,
+                "yesAsk": 53.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
+              }
+            ],
+            "reason": null,
+            "hiddenCount": 0,
+            "expectedMinChoices": 1,
+            "completeness": "unverified"
+          },
+          "spread": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          },
+          "total": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          }
+        },
+        "q4": {
+          "winner": {
+            "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/detroit-vs-philadelphia-4th-quarter-winner-dec-10-2026/",
+            "choices": [
+              {
+                "id": "display-PHI",
+                "owner": "PHI",
+                "label": "Philadelphia",
+                "displayPrice": 41.0,
+                "yesAsk": 50.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
@@ -198,15 +454,24 @@
                 "owner": "IND",
                 "label": "Indiana",
                 "displayPrice": 60.0,
-                "yesAsk": 58.0,
+                "yesAsk": 57.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
+              },
+              {
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 5.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 1,
+            "expectedMinChoices": 2,
             "completeness": "unverified"
           },
           "spread": {
@@ -227,7 +492,7 @@
               {
                 "id": "visible-ticket-IND",
                 "label": "Indiana",
-                "yesAsk": 64.0,
+                "yesAsk": 61.0,
                 "noAsk": null,
                 "owner": "IND",
                 "displayPrice": null
@@ -257,17 +522,26 @@
                 "id": "display-IND",
                 "owner": "IND",
                 "label": "Indiana",
-                "displayPrice": 59.0,
-                "yesAsk": 57.0,
+                "displayPrice": 56.0,
+                "yesAsk": 54.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
               },
               {
+                "id": "display-WAS",
+                "owner": "WAS",
+                "label": "Washington",
+                "displayPrice": 31.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-tie",
                 "owner": "tie",
                 "label": "Tie",
-                "displayPrice": 9.0,
+                "displayPrice": 4.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -275,7 +549,7 @@
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 2,
+            "expectedMinChoices": 3,
             "completeness": "unverified"
           },
           "spread": {
@@ -294,12 +568,14 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/indiana-vs-washington-2nd-quarter-winner-dec-10-2026/",
             "choices": [
               {
-                "id": "visible-ticket-IND",
-                "label": "Indiana",
-                "yesAsk": 61.0,
-                "noAsk": null,
+                "id": "display-IND",
                 "owner": "IND",
-                "displayPrice": null
+                "label": "Indiana",
+                "displayPrice": 59.0,
+                "yesAsk": 53.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
@@ -325,7 +601,7 @@
               {
                 "id": "visible-ticket-IND",
                 "label": "Indiana",
-                "yesAsk": 55.0,
+                "yesAsk": 54.0,
                 "noAsk": null,
                 "owner": "IND",
                 "displayPrice": null
@@ -354,7 +630,7 @@
               {
                 "id": "visible-ticket-IND",
                 "label": "Indiana",
-                "yesAsk": 59.0,
+                "yesAsk": 54.0,
                 "noAsk": null,
                 "owner": "IND",
                 "displayPrice": null
@@ -390,15 +666,24 @@
                 "owner": "NYK",
                 "label": "New York",
                 "displayPrice": 60.0,
-                "yesAsk": 62.0,
+                "yesAsk": 61.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
+              },
+              {
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 5.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 1,
+            "expectedMinChoices": 2,
             "completeness": "unverified"
           },
           "spread": {
@@ -420,8 +705,8 @@
                 "id": "display-NYK",
                 "owner": "NYK",
                 "label": "New York",
-                "displayPrice": 60.0,
-                "yesAsk": 65.0,
+                "displayPrice": 63.0,
+                "yesAsk": 57.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -448,17 +733,37 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/new-york-vs-charlotte-1st-quarter-winner-dec-10-2026/",
             "choices": [
               {
-                "id": "visible-ticket-CHA",
-                "label": "Charlotte",
-                "yesAsk": 44.0,
+                "id": "display-NYK",
+                "owner": "NYK",
+                "label": "New York",
+                "displayPrice": 57.0,
+                "yesAsk": 57.0,
                 "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
+              },
+              {
+                "id": "display-CHA",
                 "owner": "CHA",
-                "displayPrice": null
+                "label": "Charlotte",
+                "displayPrice": 44.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 3.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 1,
+            "expectedMinChoices": 3,
             "completeness": "unverified"
           },
           "spread": {
@@ -481,7 +786,7 @@
                 "owner": "NYK",
                 "label": "New York",
                 "displayPrice": 57.0,
-                "yesAsk": 55.0,
+                "yesAsk": 53.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -542,8 +847,8 @@
                 "id": "display-NYK",
                 "owner": "NYK",
                 "label": "New York",
-                "displayPrice": 54.0,
-                "yesAsk": 58.0,
+                "displayPrice": 61.0,
+                "yesAsk": 53.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -579,7 +884,7 @@
                 "owner": "MIA",
                 "label": "Miami",
                 "displayPrice": 59.0,
-                "yesAsk": 58.0,
+                "yesAsk": 50.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -592,11 +897,20 @@
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 3.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 2,
+            "expectedMinChoices": 3,
             "completeness": "unverified"
           },
           "spread": {
@@ -617,7 +931,7 @@
               {
                 "id": "visible-ticket-CLE",
                 "label": "Cleveland",
-                "yesAsk": 55.0,
+                "yesAsk": 50.0,
                 "noAsk": null,
                 "owner": "CLE",
                 "displayPrice": null
@@ -647,8 +961,8 @@
                 "id": "display-MIA",
                 "owner": "MIA",
                 "label": "Miami",
-                "displayPrice": 58.0,
-                "yesAsk": 57.0,
+                "displayPrice": 50.0,
+                "yesAsk": 50.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -657,7 +971,7 @@
                 "id": "display-tie",
                 "owner": "tie",
                 "label": "Tie",
-                "displayPrice": 8.0,
+                "displayPrice": 6.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -686,7 +1000,7 @@
               {
                 "id": "visible-ticket-CLE",
                 "label": "Cleveland",
-                "yesAsk": 56.0,
+                "yesAsk": 49.0,
                 "noAsk": null,
                 "owner": "CLE",
                 "displayPrice": null
@@ -715,7 +1029,7 @@
               {
                 "id": "visible-ticket-CLE",
                 "label": "Cleveland",
-                "yesAsk": 54.0,
+                "yesAsk": 48.0,
                 "noAsk": null,
                 "owner": "CLE",
                 "displayPrice": null
@@ -744,7 +1058,7 @@
               {
                 "id": "visible-ticket-CLE",
                 "label": "Cleveland",
-                "yesAsk": 55.0,
+                "yesAsk": 51.0,
                 "noAsk": null,
                 "owner": "CLE",
                 "displayPrice": null
@@ -780,7 +1094,7 @@
                 "owner": "BKN",
                 "label": "Brooklyn",
                 "displayPrice": 59.0,
-                "yesAsk": 50.0,
+                "yesAsk": 49.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -818,7 +1132,7 @@
               {
                 "id": "visible-ticket-BKN",
                 "label": "Brooklyn",
-                "yesAsk": 58.0,
+                "yesAsk": 52.0,
                 "noAsk": null,
                 "owner": "BKN",
                 "displayPrice": null
@@ -845,12 +1159,14 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/new-orleans-vs-brooklyn-1st-quarter-winner-dec-10-2026/",
             "choices": [
               {
-                "id": "visible-ticket-BKN",
-                "label": "Brooklyn",
-                "yesAsk": 53.0,
-                "noAsk": null,
+                "id": "display-BKN",
                 "owner": "BKN",
-                "displayPrice": null
+                "label": "Brooklyn",
+                "displayPrice": 48.0,
+                "yesAsk": 48.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
@@ -876,7 +1192,7 @@
               {
                 "id": "visible-ticket-BKN",
                 "label": "Brooklyn",
-                "yesAsk": 56.0,
+                "yesAsk": 52.0,
                 "noAsk": null,
                 "owner": "BKN",
                 "displayPrice": null
@@ -905,7 +1221,7 @@
               {
                 "id": "visible-ticket-BKN",
                 "label": "Brooklyn",
-                "yesAsk": 56.0,
+                "yesAsk": 50.0,
                 "noAsk": null,
                 "owner": "BKN",
                 "displayPrice": null
@@ -934,9 +1250,188 @@
               {
                 "id": "visible-ticket-BKN",
                 "label": "Brooklyn",
-                "yesAsk": 56.0,
+                "yesAsk": 53.0,
                 "noAsk": null,
                 "owner": "BKN",
+                "displayPrice": null
+              }
+            ],
+            "reason": null,
+            "hiddenCount": 0,
+            "expectedMinChoices": 1,
+            "completeness": "unverified"
+          },
+          "spread": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          },
+          "total": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          }
+        }
+      }
+    },
+    {
+      "id": "2026-12-10-POR-DAL",
+      "markets": {
+        "h1": {
+          "winner": {
+            "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/portland-vs-dallas-1st-half-winner-dec-10-2026/",
+            "choices": [
+              {
+                "id": "visible-ticket-DAL",
+                "label": "Dallas",
+                "yesAsk": 50.0,
+                "noAsk": null,
+                "owner": "DAL",
+                "displayPrice": null
+              }
+            ],
+            "reason": null,
+            "hiddenCount": 0,
+            "expectedMinChoices": 1,
+            "completeness": "unverified"
+          },
+          "spread": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          },
+          "total": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          }
+        },
+        "h2": {
+          "winner": {
+            "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/portland-vs-dallas-2nd-half-winner-dec-10-2026/",
+            "choices": [
+              {
+                "id": "visible-ticket-DAL",
+                "label": "Dallas",
+                "yesAsk": 52.0,
+                "noAsk": null,
+                "owner": "DAL",
+                "displayPrice": null
+              }
+            ],
+            "reason": null,
+            "hiddenCount": 0,
+            "expectedMinChoices": 1,
+            "completeness": "unverified"
+          },
+          "spread": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          },
+          "total": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          }
+        },
+        "q1": {
+          "winner": {
+            "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/portland-vs-dallas-1st-quarter-winner-dec-10-2026/",
+            "choices": [
+              {
+                "id": "visible-ticket-DAL",
+                "label": "Dallas",
+                "yesAsk": 49.0,
+                "noAsk": null,
+                "owner": "DAL",
+                "displayPrice": null
+              }
+            ],
+            "reason": null,
+            "hiddenCount": 0,
+            "expectedMinChoices": 1,
+            "completeness": "unverified"
+          },
+          "spread": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          },
+          "total": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          }
+        },
+        "q2": {
+          "winner": {
+            "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/portland-vs-dallas-2nd-quarter-winner-dec-10-2026/",
+            "choices": [
+              {
+                "id": "visible-ticket-DAL",
+                "label": "Dallas",
+                "yesAsk": 49.0,
+                "noAsk": null,
+                "owner": "DAL",
+                "displayPrice": null
+              }
+            ],
+            "reason": null,
+            "hiddenCount": 0,
+            "expectedMinChoices": 1,
+            "completeness": "unverified"
+          },
+          "spread": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          },
+          "total": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          }
+        },
+        "q3": {
+          "winner": {
+            "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/portland-vs-dallas-3rd-quarter-winner-dec-10-2026/",
+            "choices": [
+              {
+                "id": "visible-ticket-DAL",
+                "label": "Dallas",
+                "yesAsk": 50.0,
+                "noAsk": null,
+                "owner": "DAL",
+                "displayPrice": null
+              }
+            ],
+            "reason": null,
+            "hiddenCount": 0,
+            "expectedMinChoices": 1,
+            "completeness": "unverified"
+          },
+          "spread": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          },
+          "total": {
+            "url": null,
+            "choices": [],
+            "reason": "HTTP Error 404: Not Found"
+          }
+        },
+        "q4": {
+          "winner": {
+            "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/portland-vs-dallas-4th-quarter-winner-dec-10-2026/",
+            "choices": [
+              {
+                "id": "visible-ticket-DAL",
+                "label": "Dallas",
+                "yesAsk": 51.0,
+                "noAsk": null,
+                "owner": "DAL",
                 "displayPrice": null
               }
             ],
@@ -968,7 +1463,7 @@
               {
                 "id": "visible-ticket-MIL",
                 "label": "Milwaukee",
-                "yesAsk": 40.0,
+                "yesAsk": 35.0,
                 "noAsk": null,
                 "owner": "MIL",
                 "displayPrice": null
@@ -997,7 +1492,7 @@
               {
                 "id": "visible-ticket-MIL",
                 "label": "Milwaukee",
-                "yesAsk": 43.0,
+                "yesAsk": 42.0,
                 "noAsk": null,
                 "owner": "MIL",
                 "displayPrice": null
@@ -1024,6 +1519,25 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/toronto-vs-milwaukee-1st-quarter-winner-dec-10-2026/",
             "choices": [
               {
+                "id": "display-TOR",
+                "owner": "TOR",
+                "label": "Toronto",
+                "displayPrice": 57.0,
+                "yesAsk": 57.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
+              },
+              {
+                "id": "display-MIL",
+                "owner": "MIL",
+                "label": "Milwaukee",
+                "displayPrice": 42.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
                 "id": "display-tie",
                 "owner": "tie",
                 "label": "Tie",
@@ -1035,7 +1549,7 @@
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 1,
+            "expectedMinChoices": 3,
             "completeness": "unverified"
           },
           "spread": {
@@ -1054,6 +1568,16 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/toronto-vs-milwaukee-2nd-quarter-winner-dec-10-2026/",
             "choices": [
               {
+                "id": "display-TOR",
+                "owner": "TOR",
+                "label": "Toronto",
+                "displayPrice": 60.0,
+                "yesAsk": 59.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
+              },
+              {
                 "id": "display-tie",
                 "owner": "tie",
                 "label": "Tie",
@@ -1065,7 +1589,7 @@
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 1,
+            "expectedMinChoices": 2,
             "completeness": "unverified"
           },
           "spread": {
@@ -1148,12 +1672,14 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/oklahoma-city-vs-phoenix-1st-half-winner-dec-10-2026/",
             "choices": [
               {
-                "id": "visible-ticket-OKC",
-                "label": "Oklahoma City",
-                "yesAsk": 57.0,
-                "noAsk": null,
+                "id": "display-OKC",
                 "owner": "OKC",
-                "displayPrice": null
+                "label": "Oklahoma City",
+                "displayPrice": 55.0,
+                "yesAsk": 54.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
@@ -1179,7 +1705,7 @@
               {
                 "id": "visible-ticket-OKC",
                 "label": "Oklahoma City",
-                "yesAsk": 60.0,
+                "yesAsk": 57.0,
                 "noAsk": null,
                 "owner": "OKC",
                 "displayPrice": null
@@ -1206,12 +1732,14 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/oklahoma-city-vs-phoenix-1st-quarter-winner-dec-10-2026/",
             "choices": [
               {
-                "id": "visible-ticket-OKC",
-                "label": "Oklahoma City",
-                "yesAsk": 57.0,
+                "id": "display-PHX",
+                "owner": "PHX",
+                "label": "Phoenix",
+                "displayPrice": 47.0,
+                "yesAsk": 43.0,
                 "noAsk": null,
-                "owner": "OKC",
-                "displayPrice": null
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
@@ -1235,12 +1763,14 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/oklahoma-city-vs-phoenix-2nd-quarter-winner-dec-10-2026/",
             "choices": [
               {
-                "id": "visible-ticket-OKC",
-                "label": "Oklahoma City",
-                "yesAsk": 59.0,
-                "noAsk": null,
+                "id": "display-OKC",
                 "owner": "OKC",
-                "displayPrice": null
+                "label": "Oklahoma City",
+                "displayPrice": 54.0,
+                "yesAsk": 50.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
@@ -1266,7 +1796,7 @@
               {
                 "id": "visible-ticket-OKC",
                 "label": "Oklahoma City",
-                "yesAsk": 58.0,
+                "yesAsk": 53.0,
                 "noAsk": null,
                 "owner": "OKC",
                 "displayPrice": null
@@ -1295,7 +1825,7 @@
               {
                 "id": "visible-ticket-OKC",
                 "label": "Oklahoma City",
-                "yesAsk": 57.0,
+                "yesAsk": 52.0,
                 "noAsk": null,
                 "owner": "OKC",
                 "displayPrice": null
@@ -1330,16 +1860,25 @@
                 "id": "display-GSW",
                 "owner": "GSW",
                 "label": "Golden State",
-                "displayPrice": 57.0,
-                "yesAsk": 56.0,
+                "displayPrice": 53.0,
+                "yesAsk": 47.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
+              },
+              {
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 3.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 1,
+            "expectedMinChoices": 2,
             "completeness": "unverified"
           },
           "spread": {
@@ -1360,7 +1899,7 @@
               {
                 "id": "visible-ticket-DEN",
                 "label": "Denver",
-                "yesAsk": 56.0,
+                "yesAsk": 53.0,
                 "noAsk": null,
                 "owner": "DEN",
                 "displayPrice": null
@@ -1419,7 +1958,7 @@
               {
                 "id": "visible-ticket-DEN",
                 "label": "Denver",
-                "yesAsk": 56.0,
+                "yesAsk": 50.0,
                 "noAsk": null,
                 "owner": "DEN",
                 "displayPrice": null
@@ -1448,7 +1987,7 @@
               {
                 "id": "visible-ticket-DEN",
                 "label": "Denver",
-                "yesAsk": 56.0,
+                "yesAsk": 52.0,
                 "noAsk": null,
                 "owner": "DEN",
                 "displayPrice": null
@@ -1477,7 +2016,7 @@
               {
                 "id": "visible-ticket-DEN",
                 "label": "Denver",
-                "yesAsk": 55.0,
+                "yesAsk": 52.0,
                 "noAsk": null,
                 "owner": "DEN",
                 "displayPrice": null
@@ -1512,8 +2051,8 @@
                 "id": "display-MIN",
                 "owner": "MIN",
                 "label": "Minnesota",
-                "displayPrice": 76.0,
-                "yesAsk": 75.0,
+                "displayPrice": 70.0,
+                "yesAsk": 69.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -1542,7 +2081,7 @@
               {
                 "id": "visible-ticket-MIN",
                 "label": "Minnesota",
-                "yesAsk": 73.0,
+                "yesAsk": 67.0,
                 "noAsk": null,
                 "owner": "MIN",
                 "displayPrice": null
@@ -1569,17 +2108,28 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/minnesota-vs-sacramento-1st-quarter-winner-dec-10-2026/",
             "choices": [
               {
-                "id": "visible-ticket-MIN",
-                "label": "Minnesota",
-                "yesAsk": 72.0,
-                "noAsk": null,
+                "id": "display-MIN",
                 "owner": "MIN",
-                "displayPrice": null
+                "label": "Minnesota",
+                "displayPrice": 62.0,
+                "yesAsk": 63.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
+              },
+              {
+                "id": "display-SAC",
+                "owner": "SAC",
+                "label": "Sacramento",
+                "displayPrice": 39.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 1,
+            "expectedMinChoices": 2,
             "completeness": "unverified"
           },
           "spread": {
@@ -1598,12 +2148,14 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/minnesota-vs-sacramento-2nd-quarter-winner-dec-10-2026/",
             "choices": [
               {
-                "id": "visible-ticket-MIN",
-                "label": "Minnesota",
-                "yesAsk": 70.0,
+                "id": "display-SAC",
+                "owner": "SAC",
+                "label": "Sacramento",
+                "displayPrice": 36.0,
+                "yesAsk": 37.0,
                 "noAsk": null,
-                "owner": "MIN",
-                "displayPrice": null
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
@@ -1627,12 +2179,14 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/minnesota-vs-sacramento-3rd-quarter-winner-dec-10-2026/",
             "choices": [
               {
-                "id": "visible-ticket-MIN",
-                "label": "Minnesota",
-                "yesAsk": 69.0,
-                "noAsk": null,
+                "id": "display-MIN",
                 "owner": "MIN",
-                "displayPrice": null
+                "label": "Minnesota",
+                "displayPrice": 60.0,
+                "yesAsk": 60.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
@@ -1658,7 +2212,7 @@
               {
                 "id": "visible-ticket-MIN",
                 "label": "Minnesota",
-                "yesAsk": 64.0,
+                "yesAsk": 63.0,
                 "noAsk": null,
                 "owner": "MIN",
                 "displayPrice": null
