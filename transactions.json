@@ -8699,8 +8699,8 @@
       "usDate": "2026-12-10",
       "bet": "PHI + LAL + MIN + HOU + MEM + MIN + DEN + PHI",
       "stake": 10,
-      "payout": null,
-      "status": "pending",
+      "payout": 0,
+      "status": "loss",
       "profitIfWin": null,
       "legs": [
         {
@@ -8753,7 +8753,18 @@
         }
       ],
       "beijingDate": "2026-12-11",
-      "note": "RH_FILLED_20261210_1544_8LEG | RH Filled; 截图未显示成交份数或报价；未见微信指令，暂归小王，归属及净利润待确认；跨12/10与12/12两日赛事，按实际对阵分别记录日期；待结算"
+      "note": "RH_FILLED_20261210_1544_8LEG | RH Filled; 截图未显示成交份数或报价；未见微信指令，暂归小王，归属及净利润待确认；跨12/10与12/12两日赛事，按实际对阵分别记录日期；待结算",
+      "legResults": [
+        "loss",
+        "loss",
+        "loss",
+        "win",
+        null,
+        null,
+        null,
+        null
+      ],
+      "resultSource": "ESPN scoreboard (final scores by each leg gameDate; event identity checked when available); verify special RH settlement rules"
     },
     {
       "id": 328,
@@ -8761,8 +8772,8 @@
       "usDate": "2026-12-10",
       "bet": "LAL + MIN + HOU + DEN",
       "stake": 20,
-      "payout": null,
-      "status": "pending",
+      "payout": 0,
+      "status": "loss",
       "profitIfWin": 59,
       "legs": [
         {
@@ -8791,7 +8802,14 @@
         }
       ],
       "beijingDate": "2026-12-11",
-      "note": "RH_FILLED_20261210_1824_4LEG | RH Filled 79/79; limit $0.237; 微信20本59利，核对一致；待结算"
+      "note": "RH_FILLED_20261210_1824_4LEG | RH Filled 79/79; limit $0.237; 微信20本59利，核对一致；待结算",
+      "legResults": [
+        "loss",
+        "loss",
+        "win",
+        "loss"
+      ],
+      "resultSource": "ESPN scoreboard (final scores by each leg gameDate; event identity checked when available); verify special RH settlement rules"
     },
     {
       "id": 329,
@@ -8799,8 +8817,8 @@
       "usDate": "2026-12-10",
       "bet": "LAL",
       "stake": 20,
-      "payout": null,
-      "status": "pending",
+      "payout": 0,
+      "status": "loss",
       "profitIfWin": 8,
       "legs": [
         {
@@ -8811,7 +8829,11 @@
         }
       ],
       "beijingDate": "2026-12-11",
-      "note": "RH_FILLED_20261210_1906_LAL | RH Filled 28/28; avg $0.69; fee $0.40; 微信20本8利，核对一致；待结算"
+      "note": "RH_FILLED_20261210_1906_LAL | RH Filled 28/28; avg $0.69; fee $0.40; 微信20本8利，核对一致；待结算",
+      "legResults": [
+        "loss"
+      ],
+      "resultSource": "ESPN scoreboard (final scores by each leg gameDate; event identity checked when available); verify special RH settlement rules"
     },
     {
       "id": 330,
@@ -8819,8 +8841,8 @@
       "usDate": "2026-12-10",
       "bet": "MIN",
       "stake": 20,
-      "payout": null,
-      "status": "pending",
+      "payout": 0,
+      "status": "loss",
       "profitIfWin": 4,
       "legs": [
         {
@@ -8831,7 +8853,11 @@
         }
       ],
       "beijingDate": "2026-12-11",
-      "note": "RH_FILLED_20261210_1906_MIN | RH Filled 24/24; avg $0.81; fee $0.31; 微信20本4利，核对一致；待结算"
+      "note": "RH_FILLED_20261210_1906_MIN | RH Filled 24/24; avg $0.81; fee $0.31; 微信20本4利，核对一致；待结算",
+      "legResults": [
+        "loss"
+      ],
+      "resultSource": "ESPN scoreboard (final scores by each leg gameDate; event identity checked when available); verify special RH settlement rules"
     },
     {
       "id": 331,
@@ -8839,8 +8865,8 @@
       "usDate": "2026-12-10",
       "bet": "HOU",
       "stake": 20,
-      "payout": null,
-      "status": "pending",
+      "payout": 24.0,
+      "status": "win",
       "profitIfWin": 4,
       "legs": [
         {
@@ -8851,7 +8877,11 @@
         }
       ],
       "beijingDate": "2026-12-11",
-      "note": "RH_FILLED_20261210_1907_HOU | RH Filled 24/24; avg $0.79; fee $0.32; 微信20本4利，核对一致；待结算"
+      "note": "RH_FILLED_20261210_1907_HOU | RH Filled 24/24; avg $0.79; fee $0.32; 微信20本4利，核对一致；待结算",
+      "legResults": [
+        "win"
+      ],
+      "resultSource": "ESPN scoreboard (final scores by each leg gameDate; event identity checked when available); verify special RH settlement rules"
     },
     {
       "id": 332,
@@ -8859,8 +8889,8 @@
       "usDate": "2026-12-10",
       "bet": "DEN",
       "stake": 10,
-      "payout": null,
-      "status": "pending",
+      "payout": 0,
+      "status": "loss",
       "profitIfWin": 7,
       "legs": [
         {
@@ -8871,7 +8901,11 @@
         }
       ],
       "beijingDate": "2026-12-11",
-      "note": "RH_FILLED_20261210_1907_DEN | RH Filled 17/17; avg $0.56; fee $0.25; 微信10本7利，核对一致；待结算"
+      "note": "RH_FILLED_20261210_1907_DEN | RH Filled 17/17; avg $0.56; fee $0.25; 微信10本7利，核对一致；待结算",
+      "legResults": [
+        "loss"
+      ],
+      "resultSource": "ESPN scoreboard (final scores by each leg gameDate; event identity checked when available); verify special RH settlement rules"
     }
   ]
 }
