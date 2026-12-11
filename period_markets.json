@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "capturedAt": "2026-12-11T15:16:37+00:00",
+  "capturedAt": "2026-12-11T23:31:49+00:00",
   "source": "RH public event pages; displayPrice is INDICATIVE, yesAsk/noAsk only when verified",
   "games": [
     {
@@ -14,8 +14,8 @@
                 "id": "display-MEM",
                 "owner": "MEM",
                 "label": "Memphis",
-                "displayPrice": 58.0,
-                "yesAsk": 73.0,
+                "displayPrice": 65.0,
+                "yesAsk": 66.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -24,7 +24,7 @@
                 "id": "display-MIL",
                 "owner": "MIL",
                 "label": "Milwaukee",
-                "displayPrice": 37.0,
+                "displayPrice": 21.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -62,7 +62,7 @@
               {
                 "id": "visible-ticket-MEM",
                 "label": "Memphis",
-                "yesAsk": 70.0,
+                "yesAsk": 69.0,
                 "noAsk": null,
                 "owner": "MEM",
                 "displayPrice": null
@@ -89,12 +89,14 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/milwaukee-vs-memphis-1st-quarter-winner-dec-12-2026/",
             "choices": [
               {
-                "id": "visible-ticket-MEM",
-                "label": "Memphis",
-                "yesAsk": 69.0,
-                "noAsk": null,
+                "id": "display-MEM",
                 "owner": "MEM",
-                "displayPrice": null
+                "label": "Memphis",
+                "displayPrice": 61.0,
+                "yesAsk": 62.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
@@ -122,7 +124,7 @@
                 "owner": "MIL",
                 "label": "Milwaukee",
                 "displayPrice": 45.0,
-                "yesAsk": 43.0,
+                "yesAsk": 38.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -151,7 +153,7 @@
               {
                 "id": "visible-ticket-MEM",
                 "label": "Memphis",
-                "yesAsk": 68.0,
+                "yesAsk": 61.0,
                 "noAsk": null,
                 "owner": "MEM",
                 "displayPrice": null
@@ -182,7 +184,7 @@
                 "owner": "MEM",
                 "label": "Memphis",
                 "displayPrice": 63.0,
-                "yesAsk": 62.0,
+                "yesAsk": 60.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -217,8 +219,8 @@
                 "id": "display-CHA",
                 "owner": "CHA",
                 "label": "Charlotte",
-                "displayPrice": 59.0,
-                "yesAsk": 57.0,
+                "displayPrice": 51.0,
+                "yesAsk": 50.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -247,7 +249,7 @@
               {
                 "id": "visible-ticket-CHA",
                 "label": "Charlotte",
-                "yesAsk": 65.0,
+                "yesAsk": 57.0,
                 "noAsk": null,
                 "owner": "CHA",
                 "displayPrice": null
@@ -276,7 +278,7 @@
               {
                 "id": "visible-ticket-CHA",
                 "label": "Charlotte",
-                "yesAsk": 58.0,
+                "yesAsk": 51.0,
                 "noAsk": null,
                 "owner": "CHA",
                 "displayPrice": null
@@ -305,7 +307,7 @@
               {
                 "id": "visible-ticket-CHA",
                 "label": "Charlotte",
-                "yesAsk": 63.0,
+                "yesAsk": 52.0,
                 "noAsk": null,
                 "owner": "CHA",
                 "displayPrice": null
@@ -334,7 +336,7 @@
               {
                 "id": "visible-ticket-CHA",
                 "label": "Charlotte",
-                "yesAsk": 63.0,
+                "yesAsk": 55.0,
                 "noAsk": null,
                 "owner": "CHA",
                 "displayPrice": null
@@ -363,7 +365,7 @@
               {
                 "id": "visible-ticket-CHA",
                 "label": "Charlotte",
-                "yesAsk": 60.0,
+                "yesAsk": 56.0,
                 "noAsk": null,
                 "owner": "CHA",
                 "displayPrice": null
@@ -399,15 +401,33 @@
                 "owner": "ORL",
                 "label": "Orlando",
                 "displayPrice": 54.0,
-                "yesAsk": 53.0,
+                "yesAsk": 45.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
+              },
+              {
+                "id": "display-PHI",
+                "owner": "PHI",
+                "label": "Philadelphia",
+                "displayPrice": 51.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
+              },
+              {
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 6.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 1,
+            "expectedMinChoices": 3,
             "completeness": "unverified"
           },
           "spread": {
@@ -428,7 +448,7 @@
               {
                 "id": "visible-ticket-ORL",
                 "label": "Orlando",
-                "yesAsk": 62.0,
+                "yesAsk": 53.0,
                 "noAsk": null,
                 "owner": "ORL",
                 "displayPrice": null
@@ -455,17 +475,28 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/orlando-vs-philadelphia-1st-quarter-winner-dec-12-2026/",
             "choices": [
               {
-                "id": "visible-ticket-ORL",
-                "label": "Orlando",
+                "id": "display-PHI",
+                "owner": "PHI",
+                "label": "Philadelphia",
+                "displayPrice": 57.0,
                 "yesAsk": 55.0,
                 "noAsk": null,
-                "owner": "ORL",
-                "displayPrice": null
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
+              },
+              {
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 8.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 1,
+            "expectedMinChoices": 2,
             "completeness": "unverified"
           },
           "spread": {
@@ -488,7 +519,7 @@
                 "owner": "PHI",
                 "label": "Philadelphia",
                 "displayPrice": 53.0,
-                "yesAsk": 52.0,
+                "yesAsk": 56.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -517,7 +548,7 @@
               {
                 "id": "visible-ticket-ORL",
                 "label": "Orlando",
-                "yesAsk": 60.0,
+                "yesAsk": 51.0,
                 "noAsk": null,
                 "owner": "ORL",
                 "displayPrice": null
@@ -546,7 +577,7 @@
               {
                 "id": "visible-ticket-ORL",
                 "label": "Orlando",
-                "yesAsk": 59.0,
+                "yesAsk": 54.0,
                 "noAsk": null,
                 "owner": "ORL",
                 "displayPrice": null
@@ -581,8 +612,8 @@
                 "id": "display-GSW",
                 "owner": "GSW",
                 "label": "Golden State",
-                "displayPrice": 51.0,
-                "yesAsk": 51.0,
+                "displayPrice": 52.0,
+                "yesAsk": 48.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -591,7 +622,7 @@
                 "id": "display-tie",
                 "owner": "tie",
                 "label": "Tie",
-                "displayPrice": 1.0,
+                "displayPrice": 6.0,
                 "yesAsk": null,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)"
@@ -620,7 +651,7 @@
               {
                 "id": "visible-ticket-CLE",
                 "label": "Cleveland",
-                "yesAsk": 61.0,
+                "yesAsk": 60.0,
                 "noAsk": null,
                 "owner": "CLE",
                 "displayPrice": null
@@ -647,12 +678,14 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/golden-state-vs-cleveland-1st-quarter-winner-dec-12-2026/",
             "choices": [
               {
-                "id": "visible-ticket-CLE",
-                "label": "Cleveland",
-                "yesAsk": 60.0,
+                "id": "display-GSW",
+                "owner": "GSW",
+                "label": "Golden State",
+                "displayPrice": 52.0,
+                "yesAsk": 48.0,
                 "noAsk": null,
-                "owner": "CLE",
-                "displayPrice": null
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
@@ -676,12 +709,13 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/golden-state-vs-cleveland-2nd-quarter-winner-dec-12-2026/",
             "choices": [
               {
-                "id": "visible-ticket-CLE",
-                "label": "Cleveland",
-                "yesAsk": 59.0,
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 9.0,
+                "yesAsk": null,
                 "noAsk": null,
-                "owner": "CLE",
-                "displayPrice": null
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
@@ -707,7 +741,7 @@
               {
                 "id": "visible-ticket-CLE",
                 "label": "Cleveland",
-                "yesAsk": 60.0,
+                "yesAsk": 57.0,
                 "noAsk": null,
                 "owner": "CLE",
                 "displayPrice": null
@@ -800,7 +834,7 @@
               {
                 "id": "visible-ticket-MIA",
                 "label": "Miami",
-                "yesAsk": 62.0,
+                "yesAsk": 60.0,
                 "noAsk": null,
                 "owner": "MIA",
                 "displayPrice": null
@@ -831,15 +865,24 @@
                 "owner": "MIA",
                 "label": "Miami",
                 "displayPrice": 61.0,
-                "yesAsk": 60.0,
+                "yesAsk": 53.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
+              },
+              {
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 7.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 1,
+            "expectedMinChoices": 2,
             "completeness": "unverified"
           },
           "spread": {
@@ -860,7 +903,7 @@
               {
                 "id": "visible-ticket-MIA",
                 "label": "Miami",
-                "yesAsk": 61.0,
+                "yesAsk": 57.0,
                 "noAsk": null,
                 "owner": "MIA",
                 "displayPrice": null
@@ -889,7 +932,7 @@
               {
                 "id": "visible-ticket-MIA",
                 "label": "Miami",
-                "yesAsk": 60.0,
+                "yesAsk": 57.0,
                 "noAsk": null,
                 "owner": "MIA",
                 "displayPrice": null
@@ -920,7 +963,7 @@
                 "owner": "MIA",
                 "label": "Miami",
                 "displayPrice": 58.0,
-                "yesAsk": 58.0,
+                "yesAsk": 57.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
@@ -954,7 +997,7 @@
               {
                 "id": "visible-ticket-MIN",
                 "label": "Minnesota",
-                "yesAsk": 54.0,
+                "yesAsk": 58.0,
                 "noAsk": null,
                 "owner": "MIN",
                 "displayPrice": null
@@ -983,7 +1026,7 @@
               {
                 "id": "visible-ticket-MIN",
                 "label": "Minnesota",
-                "yesAsk": 56.0,
+                "yesAsk": 61.0,
                 "noAsk": null,
                 "owner": "MIN",
                 "displayPrice": null
@@ -1010,12 +1053,14 @@
             "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/minnesota-vs-phoenix-1st-quarter-winner-dec-12-2026/",
             "choices": [
               {
-                "id": "visible-ticket-MIN",
-                "label": "Minnesota",
-                "yesAsk": 55.0,
-                "noAsk": null,
+                "id": "display-MIN",
                 "owner": "MIN",
-                "displayPrice": null
+                "label": "Minnesota",
+                "displayPrice": 55.0,
+                "yesAsk": 54.0,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)",
+                "askVerifiedFrom": "ticket"
               }
             ],
             "reason": null,
@@ -1041,7 +1086,7 @@
               {
                 "id": "visible-ticket-MIN",
                 "label": "Minnesota",
-                "yesAsk": 55.0,
+                "yesAsk": 58.0,
                 "noAsk": null,
                 "owner": "MIN",
                 "displayPrice": null
@@ -1070,7 +1115,7 @@
               {
                 "id": "visible-ticket-MIN",
                 "label": "Minnesota",
-                "yesAsk": 55.0,
+                "yesAsk": 57.0,
                 "noAsk": null,
                 "owner": "MIN",
                 "displayPrice": null
@@ -1099,7 +1144,7 @@
               {
                 "id": "visible-ticket-MIN",
                 "label": "Minnesota",
-                "yesAsk": 56.0,
+                "yesAsk": 58.0,
                 "noAsk": null,
                 "owner": "MIN",
                 "displayPrice": null
@@ -1134,16 +1179,25 @@
                 "id": "display-DEN",
                 "owner": "DEN",
                 "label": "Denver",
-                "displayPrice": 63.0,
-                "yesAsk": 61.0,
+                "displayPrice": 61.0,
+                "yesAsk": 66.0,
                 "noAsk": null,
                 "priceSource": "RH public event selection (indicative)",
                 "askVerifiedFrom": "ticket"
+              },
+              {
+                "id": "display-tie",
+                "owner": "tie",
+                "label": "Tie",
+                "displayPrice": 6.0,
+                "yesAsk": null,
+                "noAsk": null,
+                "priceSource": "RH public event selection (indicative)"
               }
             ],
             "reason": null,
             "hiddenCount": 0,
-            "expectedMinChoices": 1,
+            "expectedMinChoices": 2,
             "completeness": "unverified"
           },
           "spread": {
@@ -1164,7 +1218,7 @@
               {
                 "id": "visible-ticket-DEN",
                 "label": "Denver",
-                "yesAsk": 61.0,
+                "yesAsk": 66.0,
                 "noAsk": null,
                 "owner": "DEN",
                 "displayPrice": null
@@ -1193,7 +1247,7 @@
               {
                 "id": "visible-ticket-DEN",
                 "label": "Denver",
-                "yesAsk": 59.0,
+                "yesAsk": 60.0,
                 "noAsk": null,
                 "owner": "DEN",
                 "displayPrice": null
@@ -1222,7 +1276,7 @@
               {
                 "id": "visible-ticket-DEN",
                 "label": "Denver",
-                "yesAsk": 59.0,
+                "yesAsk": 62.0,
                 "noAsk": null,
                 "owner": "DEN",
                 "displayPrice": null
@@ -1251,7 +1305,7 @@
               {
                 "id": "visible-ticket-DEN",
                 "label": "Denver",
-                "yesAsk": 60.0,
+                "yesAsk": 62.0,
                 "noAsk": null,
                 "owner": "DEN",
                 "displayPrice": null
@@ -1280,7 +1334,7 @@
               {
                 "id": "visible-ticket-DEN",
                 "label": "Denver",
-                "yesAsk": 58.0,
+                "yesAsk": 61.0,
                 "noAsk": null,
                 "owner": "DEN",
                 "displayPrice": null
@@ -1314,7 +1368,7 @@
               {
                 "id": "visible-ticket-ATL",
                 "label": "Atlanta",
-                "yesAsk": 51.0,
+                "yesAsk": 50.0,
                 "noAsk": null,
                 "owner": "ATL",
                 "displayPrice": null
@@ -1343,7 +1397,7 @@
               {
                 "id": "visible-ticket-ATL",
                 "label": "Atlanta",
-                "yesAsk": 53.0,
+                "yesAsk": 55.0,
                 "noAsk": null,
                 "owner": "ATL",
                 "displayPrice": null
@@ -1372,7 +1426,7 @@
               {
                 "id": "visible-ticket-ATL",
                 "label": "Atlanta",
-                "yesAsk": 52.0,
+                "yesAsk": 49.0,
                 "noAsk": null,
                 "owner": "ATL",
                 "displayPrice": null
@@ -1401,7 +1455,7 @@
               {
                 "id": "visible-ticket-ATL",
                 "label": "Atlanta",
-                "yesAsk": 53.0,
+                "yesAsk": 52.0,
                 "noAsk": null,
                 "owner": "ATL",
                 "displayPrice": null
@@ -1430,7 +1484,7 @@
               {
                 "id": "visible-ticket-ATL",
                 "label": "Atlanta",
-                "yesAsk": 53.0,
+                "yesAsk": 52.0,
                 "noAsk": null,
                 "owner": "ATL",
                 "displayPrice": null
@@ -1459,7 +1513,7 @@
               {
                 "id": "visible-ticket-ATL",
                 "label": "Atlanta",
-                "yesAsk": 54.0,
+                "yesAsk": 55.0,
                 "noAsk": null,
                 "owner": "ATL",
                 "displayPrice": null
