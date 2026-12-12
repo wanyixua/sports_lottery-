@@ -8460,37 +8460,44 @@
       "usDate": "2026-12-08",
       "bet": "MIA + MIN + LAL + HOU",
       "stake": 30,
-      "payout": null,
-      "status": "pending",
+      "payout": 0,
+      "status": "loss",
       "profitIfWin": 66,
       "legs": [
         {
           "team": "MIA",
           "market": "moneyline",
-          "gameDate": "2026-12-08",
+          "gameDate": "2026-12-10",
           "opponent": "CLE"
         },
         {
           "team": "MIN",
           "market": "moneyline",
-          "gameDate": "2026-12-08",
+          "gameDate": "2026-12-10",
           "opponent": "SAC"
         },
         {
           "team": "LAL",
           "market": "moneyline",
-          "gameDate": "2026-12-08",
+          "gameDate": "2026-12-10",
           "opponent": "UTA"
         },
         {
           "team": "HOU",
           "market": "moneyline",
-          "gameDate": "2026-12-08",
+          "gameDate": "2026-12-10",
           "opponent": "LAC"
         }
       ],
       "beijingDate": "2026-12-09",
-      "note": "RH_FILLED_20261208_4LEG | RH Filled 96/96; limit $0.297; CLE vs MIA / MIN vs SAC / UTA vs LAL / HOU vs LAC; 30本66利；未见微信指令，暂归小王；串关比赛日期暂按下单日，待核实；待结算"
+      "note": "RH_FILLED_20261208_4LEG | RH Filled 96/96; limit $0.297; CLE vs MIA / MIN vs SAC / UTA vs LAL / HOU vs LAC; 30本66利；未见微信指令，暂归小王；已核实四场实际比赛日期为美西12/10（北京时间12/11）；原下单日期保留；两赢两输，已结算",
+      "legResults": [
+        "win",
+        "loss",
+        "loss",
+        "win"
+      ],
+      "resultSource": "NBA final scores (2026-12-10 PT); historical Robinhood market cache matched all four opponents and dates; verified final scores MIA 139-89 CLE, MIN 106-109 SAC, LAL 119-120 UTA, HOU 127-113 LAC"
     },
     {
       "id": 321,
@@ -8865,7 +8872,7 @@
       "usDate": "2026-12-10",
       "bet": "HOU",
       "stake": 20,
-      "payout": 24.0,
+      "payout": 24,
       "status": "win",
       "profitIfWin": 4,
       "legs": [
