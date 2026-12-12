@@ -8913,6 +8913,67 @@
         "loss"
       ],
       "resultSource": "ESPN scoreboard (final scores by each leg gameDate; event identity checked when available); verify special RH settlement rules"
+    },
+    {
+      "id": 333,
+      "owner": "王老板",
+      "usDate": "2026-12-11",
+      "bet": "SAS (NBA Cup)",
+      "stake": 50,
+      "payout": 0,
+      "status": "loss",
+      "profitIfWin": 31,
+      "legs": [
+        {
+          "team": "SAS",
+          "market": "cup_winner",
+          "gameDate": "2026-12-11"
+        }
+      ],
+      "beijingDate": "2026-12-12",
+      "note": "RH_FILLED_20261211_1703_SAS_CUP | RH Filled 81/81; avg $0.60; fee $1.20; 2026 NBA Cup冠军合约（不是常规赛独赢），用户确认归王老板且已输；50本31利；已结算",
+      "legResults": [
+        "loss"
+      ],
+      "resultSource": "用户明确确认NBA Cup冠军合约已输"
+    },
+    {
+      "id": 334,
+      "owner": "小王",
+      "usDate": "2026-12-12",
+      "bet": "MEM + PHI + LAL + SAS",
+      "stake": 30,
+      "payout": null,
+      "status": "pending",
+      "profitIfWin": 73,
+      "legs": [
+        {
+          "team": "MEM",
+          "market": "moneyline",
+          "gameDate": "2026-12-12",
+          "opponent": "MIL"
+        },
+        {
+          "team": "PHI",
+          "market": "moneyline",
+          "gameDate": "2026-12-12",
+          "opponent": "ORL"
+        },
+        {
+          "team": "LAL",
+          "market": "moneyline",
+          "gameDate": "2026-12-14",
+          "opponent": "NOP"
+        },
+        {
+          "team": "SAS",
+          "market": "moneyline",
+          "gameDate": "2026-12-13",
+          "opponent": "LAC"
+        }
+      ],
+      "beijingDate": "2026-12-13",
+      "note": "RH_FILLED_20261212_1255_4LEG | RH Filled 103/103; limit $0.276; 30本73利；用户明确确认归小王；四腿日期已按实际对阵核对（美西12/12、12/13、12/14）；按最早场次北京时间12/13归档；待结算"
     }
   ]
 }
